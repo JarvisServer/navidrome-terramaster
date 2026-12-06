@@ -60,9 +60,9 @@ The build downloads the upstream official release, verifies its GitHub SHA-256 d
 
 ## Source and license
 
-Navidrome: https://github.com/navidrome/navidrome/tree/v0.65.0 (GNU AGPLv3; bundled LICENSE).
+Navidrome: https://github.com/navidrome/navidrome/tree/v0.65.0 (GNU GPLv3; bundled LICENSE).
 
-Apple Music plugin: https://github.com/navidrome/apple-music-plugin/tree/v0.2.0 (bundled upstream license).
+Apple Music plugin: https://github.com/navidrome/apple-music-plugin/tree/v0.2.0 (GNU GPLv3; bundled upstream license).
 
 The corresponding source archives are included as release assets. Upstream sources include their build scripts and dependency manifests. Build instructions: https://www.navidrome.org/docs/installation/build-from-source/ . Packaging source is in this repository under the MIT license. No upstream endorsement is implied. Support for packaging: repository Issues; upstream documentation: https://www.navidrome.org/docs/ .
 
