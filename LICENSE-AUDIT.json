@@ -1020,6 +1020,54 @@
     "PROVENANCE.json",
     "README.md"
   ],
+  "font_evidence": {
+    "font_path": "ui/public/fonts/Unbounded-Variable.woff2",
+    "sha256": "0bc1485a9593ca9f452ca78951c81e553a9e361ecd49e07c37da8ea1d27dacc1",
+    "size": 259144,
+    "name_records": {
+      "0": [
+        "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)"
+      ],
+      "1": [
+        "Unbounded"
+      ],
+      "2": [
+        "Regular"
+      ],
+      "3": [
+        "1.701;NAN;Unbounded-Regular"
+      ],
+      "4": [
+        "Unbounded Regular"
+      ],
+      "5": [
+        "Version 1.701;gftools[0.9.28.dev5+ged2979d]"
+      ],
+      "6": [
+        "Unbounded-Regular"
+      ],
+      "8": [
+        "NaN"
+      ],
+      "9": [
+        "Luke Prowse, Jean-Baptiste Morizot, F\u00e1tima L\u00e1zaro, Florian Runge"
+      ],
+      "11": [
+        "www.nan.xyz"
+      ],
+      "13": [
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+      ],
+      "14": [
+        "https://scripts.sil.org/OFL"
+      ]
+    },
+    "font_bytes_present_in_actual_executable": true,
+    "notice_source": "https://raw.githubusercontent.com/google/fonts/ca71f3524c547bb503e6fbc025ec7b8a088f4aff/ofl/unbounded/OFL.txt",
+    "notice_sha256": "31e5d4e83955e7103c34570dd49b0570ef490800bd65b42923c0dd02445263b3",
+    "license": "OFL-1.1",
+    "notice_path": "fonts/Unbounded/OFL.txt"
+  },
   "compiler_comment": "\nDump delle stringhe della sezione \".comment\":\n  [     0]  GCC: (Debian 14.2.0-19) 14.2.0\n\n",
   "source_cache_evidence": [
     {

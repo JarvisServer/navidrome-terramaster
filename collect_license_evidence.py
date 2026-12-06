@@ -70,6 +70,7 @@ evidence = {
     'npm_missing_notice_file': [x for x in npm if not x['notices']],
     'npm_runtime_caveat': 'Lockfile dev flags are not a list of modules actually shipped in the minified UI. Some notices may exist in source headers, README files or bundled JavaScript; absence of a LICENSE file alone does not establish infringement.',
     'candidate_license_directory_files': sorted(str(p.relative_to(binary.parent.parent / 'licenses')) for p in (binary.parent.parent / 'licenses').rglob('*') if p.is_file()),
+    'font_evidence': json.loads((R / 'FONT-AUDIT.json').read_text()),
     'compiler_comment': subprocess.check_output(['readelf', '-p', '.comment', str(binary)], text=True),
     'source_cache_evidence': source_cache,
     'blockers': [
