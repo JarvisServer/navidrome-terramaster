@@ -1,6 +1,8 @@
 # Navidrome (Hermes) for TerraMaster TOS 7
 
-Independent community packaging by **Hermes**. This is not an official Navidrome or TerraMaster release and is not the OutkastM package. Upstream Navidrome 0.65.0 is distributed unmodified with its license and corresponding source.
+Independent community packaging by **Hermes**. This is not an official Navidrome or TerraMaster release and is not the OutkastM package. Upstream Navidrome 0.65.0 is distributed unmodified with its original GPLv3 license and upstream source archive.
+
+**License audit pending:** the completeness of Corresponding Source and notices for all embedded dependencies is still being checked. The beta is not yet submitted to TerraMaster. Do not treat the current candidate as license-certified or ready for further redistribution.
 
 ## Requirements and installation
 
@@ -64,7 +66,7 @@ Navidrome: https://github.com/navidrome/navidrome/tree/v0.65.0 (GNU GPLv3; bundl
 
 Apple Music plugin: https://github.com/navidrome/apple-music-plugin/tree/v0.2.0 (GNU GPLv3; bundled upstream license).
 
-The corresponding source archives are included as release assets. Upstream sources include their build scripts and dependency manifests. Build instructions: https://www.navidrome.org/docs/installation/build-from-source/ . Packaging source is in this repository under the MIT license. No upstream endorsement is implied. Support for packaging: repository Issues; upstream documentation: https://www.navidrome.org/docs/ .
+The upstream source archives are included as release assets. Upstream sources include their build scripts and dependency manifests; verification that this covers all GPL Corresponding Source obligations is still pending. Build instructions: https://www.navidrome.org/docs/installation/build-from-source/ . Packaging source is in this repository under the MIT license, which does not relicense Navidrome or its plugin. No upstream endorsement is implied. Support for packaging: repository Issues; upstream documentation: https://www.navidrome.org/docs/ .
 
 ## Changelog
 
