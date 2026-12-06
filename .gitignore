@@ -3,3 +3,6 @@
 /downloads/
 /qa-results/
 __pycache__/
+audit/
+license-materials/
+node_modules/

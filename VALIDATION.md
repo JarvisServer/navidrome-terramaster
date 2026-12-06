@@ -19,6 +19,6 @@ Executed in a disposable Ubuntu 22.04 container on x86-64:
 
 TOS-created user, volume mapping, shared-folder creation and systemctl calls were **simulated** in this container. The test did not boot systemd or enforce its mount namespace sandbox. No production library or credentials were used.
 
-Pending before stable release: clean TOS 7 App Center installation, user creation timing, platform service/nginx registration, shared-folder ACLs, start/stop/reboot through App Center and end-to-end playback/transcoding using a client. The package is submitted as a beta candidate with these limits disclosed, not as a certified stable release.
+Pending before stable release: clean TOS 7 App Center installation, user creation timing, platform service/nginx registration, shared-folder ACLs, start/stop/reboot through App Center and end-to-end playback/transcoding using a client. No version was submitted to TerraMaster for review. The license audit blocked distribution and the installable beta was withdrawn; see LICENSE-AUDIT.md. Functional checks do not establish licensing compliance.
 
 The user's existing OutkastM-based Navidrome installation was not replaced by this candidate.

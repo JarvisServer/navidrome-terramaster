@@ -2,11 +2,11 @@
 
 Independent community packaging by **Hermes**. This is not an official Navidrome or TerraMaster release and is not the OutkastM package. Upstream Navidrome 0.65.0 is distributed unmodified with its original GPLv3 license and upstream source archive.
 
-**License audit pending:** the completeness of Corresponding Source and notices for all embedded dependencies is still being checked. The beta is not yet submitted to TerraMaster. Do not treat the current candidate as license-certified or ready for further redistribution.
+**Candidate withdrawn after license audit:** the completed review found unresolved source/notice/relinking requirements. The installable 0.65.0.1 download has been withdrawn; source archives and audit evidence remain available. No version was submitted to TerraMaster for review. See [LICENSE-AUDIT.md](LICENSE-AUDIT.md) for the findings and required remediation. This candidate is not ready for redistribution.
 
 ## Requirements and installation
 
-TOS 7.0 or later, x86-64/amd64. Package ID: `hermes-navidrome`; version: `0.65.0.1` (beta). Use App Center manual installation to select `hermes-navidrome_x86_64.deb`. The platform creates the dedicated non-root service account and registers systemd/nginx. The system FFmpeg package is a declared dependency.
+The following describes the withdrawn candidate, not an available or approved installation. Target: TOS 7.0 or later, x86-64/amd64. Package ID: `hermes-navidrome`; version: `0.65.0.1` (beta). The system FFmpeg package is a declared dependency. TOS registration assumptions still need a clean-device test.
 
 Open Navidrome from App Center. The launcher links to `/hermes-navidrome/app/`. Subsonic clients can connect to `http://NAS-IP:14533/hermes-navidrome/app`. Create the first administrator account yourself; no credentials are supplied with the package.
 
@@ -66,8 +66,8 @@ Navidrome: https://github.com/navidrome/navidrome/tree/v0.65.0 (GNU GPLv3; bundl
 
 Apple Music plugin: https://github.com/navidrome/apple-music-plugin/tree/v0.2.0 (GNU GPLv3; bundled upstream license).
 
-The upstream source archives are included as release assets. Upstream sources include their build scripts and dependency manifests; verification that this covers all GPL Corresponding Source obligations is still pending. Build instructions: https://www.navidrome.org/docs/installation/build-from-source/ . Packaging source is in this repository under the MIT license, which does not relicense Navidrome or its plugin. No upstream endorsement is implied. Support for packaging: repository Issues; upstream documentation: https://www.navidrome.org/docs/ .
+The upstream source archives are included as release assets. The audit found that these archives alone do not establish complete Corresponding Source or notice/relinking compliance for embedded dependencies; see [LICENSE-AUDIT.md](LICENSE-AUDIT.md). Upstream build instructions: https://www.navidrome.org/docs/installation/build-from-source/ . Packaging source is in this repository under the MIT license, which does not relicense Navidrome or its plugin. No upstream endorsement is implied. Support for packaging: repository Issues; upstream documentation: https://www.navidrome.org/docs/ .
 
 ## Changelog
 
-2026-12-06 — 0.65.0.1 beta: initial independent TOS 7 amd64 package, Navidrome 0.65.0, optional Apple Music album covers, native App Center metadata, persistent share, isolated service, reproducible packaging script.
+2026-12-06 — 0.65.0.1 beta: initial independent TOS 7 amd64 candidate, subsequently withdrawn after license/source audit. Packaging build script and functional validation retained for review.

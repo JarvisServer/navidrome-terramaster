@@ -1,0 +1,1556 @@
+[
+  {
+    "path": "dario.cat/mergo",
+    "version": "v1.0.2",
+    "sum": "h1:85+piFYR1tMbRrLcDwR18y4UKJ3aH1Tbzi24VRW1TK8=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/dario.cat/mergo@v1.0.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.zip"
+  },
+  {
+    "path": "github.com/Masterminds/semver/v3",
+    "version": "v3.4.0",
+    "sum": "h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/Masterminds/semver/v3@v3.4.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.zip"
+  },
+  {
+    "path": "github.com/Masterminds/semver/v3",
+    "version": "v3.5.0",
+    "sum": "h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/Masterminds/semver/v3@v3.5.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.5.0.zip"
+  },
+  {
+    "path": "github.com/Masterminds/squirrel",
+    "version": "v1.5.4",
+    "sum": "h1:uUcX/aBc8O7Fg9kaISIUsHXdKuqehiXAMQTYX8afzqM=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/Masterminds/squirrel@v1.5.4/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/!masterminds/squirrel/@v/v1.5.4.zip"
+  },
+  {
+    "path": "github.com/andybalholm/cascadia",
+    "version": "v1.3.5",
+    "sum": "h1:RLjq12WJy58dN6eCIQrz0bAGZkztHWsEPFxP53Y7Ms8=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/andybalholm/cascadia@v1.3.5/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/andybalholm/cascadia/@v/v1.3.5.zip"
+  },
+  {
+    "path": "github.com/apapsch/go-jsonmerge/v2",
+    "version": "v2.0.0",
+    "sum": "h1:axGnT1gRIfimI7gJifB699GoE/oq+F2MU7Dml6nw9rQ=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/apapsch/go-jsonmerge/v2@v2.0.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/apapsch/go-jsonmerge/v2/@v/v2.0.0.zip"
+  },
+  {
+    "path": "github.com/atombender/go-jsonschema",
+    "version": "v0.20.0",
+    "sum": "h1:AHg0LeI0HcjQ686ALwUNqVJjNRcSXpIR6U+wC2J0aFY=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/atombender/go-jsonschema@v0.20.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/atombender/go-jsonschema/@v/v0.20.0.zip"
+  },
+  {
+    "path": "github.com/aymerick/douceur",
+    "version": "v0.2.0",
+    "sum": "h1:Mv+mAeH1Q+n9Fr+oyamOlAkUNPWPlA8PPGR0QAaYuPk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/aymerick/douceur@v0.2.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/aymerick/douceur/@v/v0.2.0.zip"
+  },
+  {
+    "path": "github.com/beorn7/perks",
+    "version": "v1.0.1",
+    "sum": "h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/beorn7/perks@v1.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.zip"
+  },
+  {
+    "path": "github.com/bmatcuk/doublestar/v4",
+    "version": "v4.10.7",
+    "sum": "h1:zcFCzVP2tosKRCXLXISX2dQ9YWXAvB3u7bhc1CDLc64=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/bmatcuk/doublestar/v4@v4.10.7/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/bmatcuk/doublestar/v4/@v/v4.10.7.zip"
+  },
+  {
+    "path": "github.com/cespare/reflex",
+    "version": "v0.3.2",
+    "sum": "h1:SBN/trM94Ifs/ozz77cR3KxKm4dNE22zfG+0+54y5bQ=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/cespare/reflex@v0.3.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/cespare/reflex/@v/v0.3.2.zip"
+  },
+  {
+    "path": "github.com/cespare/xxhash/v2",
+    "version": "v2.3.0",
+    "sum": "h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/cespare/xxhash/v2@v2.3.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+  },
+  {
+    "path": "github.com/creack/pty",
+    "version": "v1.1.24",
+    "sum": "h1:bJrF4RRfyJnbTJqzRLHzcGaZK1NeM5kTC9jGgovnR1s=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/creack/pty@v1.1.24/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.zip"
+  },
+  {
+    "path": "github.com/davecgh/go-spew",
+    "version": "v1.1.1",
+    "sum": "h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/davecgh/go-spew@v1.1.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+  },
+  {
+    "path": "github.com/decred/dcrd/dcrec/secp256k1/v4",
+    "version": "v4.4.1",
+    "sum": "h1:5RVFMOWjMyRy8cARdy79nAmgYw3hK/4HUq48LQ6Wwqo=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/decred/dcrd/dcrec/secp256k1/v4/@v/v4.4.1.zip"
+  },
+  {
+    "path": "github.com/deluan/go-taglib",
+    "version": "v0.0.0-20260913142955-d55e0c9353cb",
+    "sum": "h1:CGVY6RtDsqaleUFogGP03m3a/9OKi3ZMDr5nhm51Emk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/deluan/go-taglib@v0.0.0-20260913142955-d55e0c9353cb/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/deluan/go-taglib/@v/v0.0.0-20260913142955-d55e0c9353cb.zip"
+  },
+  {
+    "path": "github.com/deluan/rest",
+    "version": "v1.0.1",
+    "sum": "h1:Enuzzfd88C1/lG6Jqr2NgRreJoClaFuWcOuspeKWHZ8=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/deluan/rest@v1.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/deluan/rest/@v/v1.0.1.zip"
+  },
+  {
+    "path": "github.com/deluan/sanitize",
+    "version": "v0.0.0-20241120162836-fdfd8fdfaa55",
+    "sum": "h1:wSCnggTs2f2ji6nFwQmfwgINcmSMj0xF0oHnoyRSPe4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/deluan/sanitize@v0.0.0-20241120162836-fdfd8fdfaa55/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/deluan/sanitize/@v/v0.0.0-20241120162836-fdfd8fdfaa55.zip"
+  },
+  {
+    "path": "github.com/dexterlb/mpvipc",
+    "version": "v0.0.0-20260722094525-0cf47d745b36",
+    "sum": "h1:KtPfdSST6e0vJbMzMmVqPa5mO1u8vMBlybRCW2ieXpA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/dexterlb/mpvipc@v0.0.0-20260722094525-0cf47d745b36/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/dexterlb/mpvipc/@v/v0.0.0-20260722094525-0cf47d745b36.zip"
+  },
+  {
+    "path": "github.com/djherbis/atime",
+    "version": "v1.1.0",
+    "sum": "h1:rgwVbP/5by8BvvjBNrbh64Qz33idKT3pSnMSJsxhi0g=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/djherbis/atime@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/djherbis/atime/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/djherbis/fscache",
+    "version": "v0.10.2-0.20260829235704-6d85d5878c22",
+    "sum": "h1:GNKxzBirvK9arfVRGVebhFYBp3tnOZG3nlIog6N5/6I=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/djherbis/fscache@v0.10.2-0.20260829235704-6d85d5878c22/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/djherbis/fscache/@v/v0.10.2-0.20260829235704-6d85d5878c22.zip"
+  },
+  {
+    "path": "github.com/djherbis/stream",
+    "version": "v1.5.2",
+    "sum": "h1:6bKPjb0H6E7HDQM7OcYoRbJHM0bk22ttLA/tlBYnXMQ=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/djherbis/stream@v1.5.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/djherbis/stream/@v/v1.5.2.zip"
+  },
+  {
+    "path": "github.com/djherbis/times",
+    "version": "v1.6.0",
+    "sum": "h1:w2ctJ92J8fBvWPxugmXIv7Nz7Q3iDMKNx9v5ocVH20c=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/djherbis/times@v1.6.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/djherbis/times/@v/v1.6.0.zip"
+  },
+  {
+    "path": "github.com/dustin/go-humanize",
+    "version": "v1.1.0",
+    "sum": "h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/dustin/go-humanize@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/dylibso/observe-sdk/go",
+    "version": "v0.0.0-20240828172851-9145d8ad07e1",
+    "sum": "h1:idfl8M8rPW93NehFw5H1qqH8yG158t5POr+LX9avbJY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/dylibso/observe-sdk/go@v0.0.0-20240828172851-9145d8ad07e1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/dylibso/observe-sdk/go/@v/v0.0.0-20240828172851-9145d8ad07e1.zip"
+  },
+  {
+    "path": "github.com/ebitengine/purego",
+    "version": "v0.11.1",
+    "sum": "h1:2zpWRSQNVKN4eKsKO9eM1ILDgWfYMY9GwqRmK6XeQ/0=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/ebitengine/purego@v0.11.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/ebitengine/purego/@v/v0.11.1.zip"
+  },
+  {
+    "path": "github.com/extism/go-pdk",
+    "version": "v1.1.3",
+    "sum": "h1:hfViMPWrqjN6u67cIYRALZTZLk/enSPpNKa+rZ9X2SQ=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/extism/go-pdk@v1.1.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/extism/go-pdk/@v/v1.1.3.zip"
+  },
+  {
+    "path": "github.com/extism/go-sdk",
+    "version": "v1.7.1",
+    "sum": "h1:lWJos6uY+tRFdlIHR+SJjwFDApY7OypS/2nMhiVQ9Sw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/extism/go-sdk@v1.7.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/extism/go-sdk/@v/v1.7.1.zip"
+  },
+  {
+    "path": "github.com/fatih/structs",
+    "version": "v1.1.0",
+    "sum": "h1:Q7juDM0QtcnhCpeyLGQKyg4TOIghuNXrkL32pHAUMxo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/fatih/structs@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/fatih/structs/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/fsnotify/fsnotify",
+    "version": "v1.10.1",
+    "sum": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/fsnotify/fsnotify@v1.10.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.zip"
+  },
+  {
+    "path": "github.com/gen2brain/webp",
+    "version": "v0.6.4",
+    "sum": "h1:SUDdmxADOAiPQ+5ylNmuHhuYf2dOi0KgKZHL5vpVCNU=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/gen2brain/webp@v0.6.4/LICENSE",
+      "go/github.com/gen2brain/webp@v0.6.4/lib/LICENSE.libwebp"
+    ],
+    "source": "https://proxy.golang.org/github.com/gen2brain/webp/@v/v0.6.4.zip"
+  },
+  {
+    "path": "github.com/getkin/kin-openapi",
+    "version": "v0.153.0",
+    "sum": "h1:Qo4qWW+Pj8o90LUTE6MDyG5TJAtWnfvrcWOBcWg7eBw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/getkin/kin-openapi@v0.153.0/LICENSE",
+      "go/github.com/getkin/kin-openapi@v0.153.0/openapi3/license.go"
+    ],
+    "source": "https://proxy.golang.org/github.com/getkin/kin-openapi/@v/v0.153.0.zip"
+  },
+  {
+    "path": "github.com/go-chi/chi/v5",
+    "version": "v5.5.0",
+    "sum": "h1:xdKQ1dJmVJsmgahrXSKhUx8NyVPzpwdlyrrQFpMPJgg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-chi/chi/v5@v5.5.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-chi/chi/v5/@v/v5.5.0.zip"
+  },
+  {
+    "path": "github.com/go-chi/cors",
+    "version": "v1.2.2",
+    "sum": "h1:Jmey33TE+b+rB7fT8MUy1u0I4L+NARQlK6LhzKPSyQE=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-chi/cors@v1.2.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-chi/cors/@v/v1.2.2.zip"
+  },
+  {
+    "path": "github.com/go-chi/httprate",
+    "version": "v0.16.1",
+    "sum": "h1:q2M8FmDsI4oEr1oRX43N+VeA0Ujd1tb/EasrSzXy87o=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-chi/httprate@v0.16.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-chi/httprate/@v/v0.16.1.zip"
+  },
+  {
+    "path": "github.com/go-chi/jwtauth/v5",
+    "version": "v5.4.0",
+    "sum": "h1:Ieh0xMJsFvqylqJ02/mQHKzbbKO9DYNBh4DPKCwTwYI=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-chi/jwtauth/v5@v5.4.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-chi/jwtauth/v5/@v/v5.4.0.zip"
+  },
+  {
+    "path": "github.com/go-logr/logr",
+    "version": "v1.4.3",
+    "sum": "h1:CjnDlHq8ikf6E492q6eKboGOC0T8CDaOvkHCIg8idEI=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/go-logr/logr@v1.4.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.3.zip"
+  },
+  {
+    "path": "github.com/go-logr/logr",
+    "version": "v1.4.4",
+    "sum": "h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/go-logr/logr@v1.4.4/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+  },
+  {
+    "path": "github.com/go-openapi/jsonpointer",
+    "version": "v0.22.5",
+    "sum": "h1:8on/0Yp4uTb9f4XvTrM2+1CPrV05QPZXu+rvu2o9jcA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-openapi/jsonpointer@v0.22.5/LICENSE",
+      "go/github.com/go-openapi/jsonpointer@v0.22.5/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-openapi/jsonpointer/@v/v0.22.5.zip"
+  },
+  {
+    "path": "github.com/go-openapi/swag/jsonname",
+    "version": "v0.25.5",
+    "sum": "h1:8p150i44rv/Drip4vWI3kGi9+4W9TdI3US3uUYSFhSo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-openapi/swag/jsonname@v0.25.5/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-openapi/swag/jsonname/@v/v0.25.5.zip"
+  },
+  {
+    "path": "github.com/go-task/slim-sprig/v3",
+    "version": "v3.0.0",
+    "sum": "h1:sUs3vkvUymDpBKi3qH1YSqBQk9+9D/8M2mN1vB6EwHI=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/go-task/slim-sprig/v3@v3.0.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.zip"
+  },
+  {
+    "path": "github.com/go-viper/encoding/ini",
+    "version": "v0.1.1",
+    "sum": "h1:MVWY7B2XNw7lnOqHutGRc97bF3rP7omOdgjdMPAJgbs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-viper/encoding/ini@v0.1.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-viper/encoding/ini/@v/v0.1.1.zip"
+  },
+  {
+    "path": "github.com/go-viper/mapstructure/v2",
+    "version": "v2.5.0",
+    "sum": "h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/go-viper/mapstructure/v2@v2.5.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/go-viper/mapstructure/v2/@v/v2.5.0.zip"
+  },
+  {
+    "path": "github.com/gobwas/glob",
+    "version": "v1.0.0",
+    "sum": "h1:p+FKbLEIsK1yZ39/OINwFvqNb5oyPY4H8xcy6uYu8dg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/gobwas/glob@v1.0.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/gobwas/glob/@v/v1.0.0.zip"
+  },
+  {
+    "path": "github.com/goccy/go-json",
+    "version": "v0.11.2",
+    "sum": "h1:jdZv93Tt4ioR8yW1CoNsvSxrcZlCXAUU1aZXN7gpXUA=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/goccy/go-json@v0.11.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/goccy/go-json/@v/v0.11.2.zip"
+  },
+  {
+    "path": "github.com/goccy/go-yaml",
+    "version": "v1.19.2",
+    "sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/goccy/go-yaml@v1.19.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/goccy/go-yaml/@v/v1.19.2.zip"
+  },
+  {
+    "path": "github.com/gohugoio/hashstructure",
+    "version": "v1.1.0",
+    "sum": "h1:38yUfZBca6qXSbUpteLhjDGLNskclHaguFBYpjaRjf4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/gohugoio/hashstructure@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/gohugoio/hashstructure/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/google/go-cmp",
+    "version": "v0.7.0",
+    "sum": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/google/go-cmp@v0.7.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+  },
+  {
+    "path": "github.com/google/go-pipeline",
+    "version": "v0.0.0-20230411140531-6cbedfc1d3fc",
+    "sum": "h1:hd+uUVsB1vdxohPneMrhGH2YfQuH5hRIK9u4/XCeUtw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/google/go-pipeline@v0.0.0-20230411140531-6cbedfc1d3fc/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/go-pipeline/@v/v0.0.0-20230411140531-6cbedfc1d3fc.zip"
+  },
+  {
+    "path": "github.com/google/pprof",
+    "version": "v0.0.0-20260115054156-294ebfa9ad83",
+    "sum": "h1:z2ogiKUYzX5Is6zr/vP9vJGqPwcdqsWjOt+V8J7+bTc=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/google/pprof@v0.0.0-20260115054156-294ebfa9ad83/LICENSE",
+      "go/github.com/google/pprof@v0.0.0-20260115054156-294ebfa9ad83/AUTHORS",
+      "go/github.com/google/pprof@v0.0.0-20260115054156-294ebfa9ad83/third_party/svgpan/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260115054156-294ebfa9ad83.zip"
+  },
+  {
+    "path": "github.com/google/pprof",
+    "version": "v0.0.0-20260906184651-6331bc6350fe",
+    "sum": "h1:QAinXoAFJdGQYztXn3VpFey7KCwpedbZ/EkzbplQ0cY=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/google/pprof@v0.0.0-20260906184651-6331bc6350fe/LICENSE",
+      "go/github.com/google/pprof@v0.0.0-20260906184651-6331bc6350fe/AUTHORS",
+      "go/github.com/google/pprof@v0.0.0-20260906184651-6331bc6350fe/third_party/svgpan/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260906184651-6331bc6350fe.zip"
+  },
+  {
+    "path": "github.com/google/subcommands",
+    "version": "v1.2.0",
+    "sum": "h1:vWQspBTo2nEqTUFita5/KeEWlUL8kQObDFbub/EN9oE=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/google/subcommands@v1.2.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/subcommands/@v/v1.2.0.zip"
+  },
+  {
+    "path": "github.com/google/uuid",
+    "version": "v1.6.0",
+    "sum": "h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/google/uuid@v1.6.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+  },
+  {
+    "path": "github.com/google/wire",
+    "version": "v0.7.0",
+    "sum": "h1:JxUKI6+CVBgCO2WToKy/nQk0sS+amI9z9EjVmdaocj4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/google/wire@v0.7.0/LICENSE",
+      "go/github.com/google/wire@v0.7.0/AUTHORS"
+    ],
+    "source": "https://proxy.golang.org/github.com/google/wire/@v/v0.7.0.zip"
+  },
+  {
+    "path": "github.com/gorilla/css",
+    "version": "v1.0.1",
+    "sum": "h1:ntNaBIghp6JmvWnxbZKANoLyuXTPZ4cAMlo6RyhlbO8=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/gorilla/css@v1.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/gorilla/css/@v/v1.0.1.zip"
+  },
+  {
+    "path": "github.com/gorilla/mux",
+    "version": "v1.8.0",
+    "sum": "h1:i40aqfkR1h2SlN9hojwV5ZA91wcXFOvkdNIeFDP5koI=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/gorilla/mux@v1.8.0/LICENSE",
+      "go/github.com/gorilla/mux@v1.8.0/AUTHORS"
+    ],
+    "source": "https://proxy.golang.org/github.com/gorilla/mux/@v/v1.8.0.zip"
+  },
+  {
+    "path": "github.com/gorilla/websocket",
+    "version": "v1.5.3",
+    "sum": "h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aNNg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/gorilla/websocket@v1.5.3/LICENSE",
+      "go/github.com/gorilla/websocket@v1.5.3/AUTHORS"
+    ],
+    "source": "https://proxy.golang.org/github.com/gorilla/websocket/@v/v1.5.3.zip"
+  },
+  {
+    "path": "github.com/hashicorp/errwrap",
+    "version": "v1.1.0",
+    "sum": "h1:OxrOeh75EUXMY8TBjag2fzXGZ40LB6IKw45YeGUDY2I=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/hashicorp/errwrap@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/hashicorp/go-multierror",
+    "version": "v1.1.1",
+    "sum": "h1:H5DkEtf6CXdFp0N0Em5UCwQpXMWke8IA0+lD48awMYo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/hashicorp/go-multierror@v1.1.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/hashicorp/go-multierror/@v/v1.1.1.zip"
+  },
+  {
+    "path": "github.com/ianlancetaylor/demangle",
+    "version": "v0.0.0-20260724033716-83e58baca724",
+    "sum": "h1:QixF8Mcbe87ET7pK/fPbBJ9GXFddmEY8yYMepzMzo30=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/ianlancetaylor/demangle@v0.0.0-20260724033716-83e58baca724/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/ianlancetaylor/demangle/@v/v0.0.0-20260724033716-83e58baca724.zip"
+  },
+  {
+    "path": "github.com/inconshreveable/mousetrap",
+    "version": "v1.1.0",
+    "sum": "h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/inconshreveable/mousetrap@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.zip"
+  },
+  {
+    "path": "github.com/jellydator/ttlcache/v3",
+    "version": "v3.4.1",
+    "sum": "h1:bOdXmXiycyK6E6Qjyuj5vl+/vU3SCOoDs8a86NbHjAQ=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/jellydator/ttlcache/v3@v3.4.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/jellydator/ttlcache/v3/@v/v3.4.1.zip"
+  },
+  {
+    "path": "github.com/kardianos/service",
+    "version": "v1.3.0",
+    "sum": "h1:/LGy+xPP2TM+GLTiCZ2di7cy0Jd/qrawlTUfqKYFdTI=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/kardianos/service@v1.3.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/kardianos/service/@v/v1.3.0.zip"
+  },
+  {
+    "path": "github.com/kballard/go-shellquote",
+    "version": "v0.0.0-20180428030007-95032a82bc51",
+    "sum": "h1:Z9n2FFNUXsshfwJMBgNA0RU6/i7WVaAegv3PtuIHPMs=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/kballard/go-shellquote@v0.0.0-20180428030007-95032a82bc51/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/kballard/go-shellquote/@v/v0.0.0-20180428030007-95032a82bc51.zip"
+  },
+  {
+    "path": "github.com/klauspost/cpuid/v2",
+    "version": "v2.4.0",
+    "sum": "h1:S6Hrbc7+ywsr0r+RLapfGBHfyefhCTwEh3A0tV913Dw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/klauspost/cpuid/v2@v2.4.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/klauspost/cpuid/v2/@v/v2.4.0.zip"
+  },
+  {
+    "path": "github.com/kr/pretty",
+    "version": "v0.3.1",
+    "sum": "h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/kr/pretty@v0.3.1/License"
+    ],
+    "source": "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+  },
+  {
+    "path": "github.com/kr/text",
+    "version": "v0.2.0",
+    "sum": "h1:5Nx0Ya0ZqY2ygV366QzturHI13Jq95ApcVaJBhpS+AY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/kr/text@v0.2.0/License"
+    ],
+    "source": "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+  },
+  {
+    "path": "github.com/lann/builder",
+    "version": "v0.0.0-20180802200727-47ae307949d0",
+    "sum": "h1:SOEGU9fKiNWd/HOJuq6+3iTQz8KNCLtVX6idSoTLdUw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lann/builder@v0.0.0-20180802200727-47ae307949d0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lann/builder/@v/v0.0.0-20180802200727-47ae307949d0.zip"
+  },
+  {
+    "path": "github.com/lann/ps",
+    "version": "v0.0.0-20150810152359-62de8c46ede0",
+    "sum": "h1:P6pPBnrTSX3DEVR4fDembhRWSsG5rVo6hYhAB/ADZrk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lann/ps@v0.0.0-20150810152359-62de8c46ede0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lann/ps/@v/v0.0.0-20150810152359-62de8c46ede0.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/blackmagic",
+    "version": "v1.0.4",
+    "sum": "h1:IwQibdnf8l2KoO+qC3uT4OaTWsW7tuRQXy9TRN9QanA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/blackmagic@v1.0.4/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/blackmagic/@v/v1.0.4.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/dsig",
+    "version": "v1.4.0",
+    "sum": "h1:g7LUjK8cT74A5DzBXJI5HzsJuLhoYN0Wzj4nuOMIrH8=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/dsig@v1.4.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/dsig/@v/v1.4.0.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/dsig-secp256k1",
+    "version": "v1.0.0",
+    "sum": "h1:JpDe4Aybfl0soBvoVwjqDbp+9S1Y2OM7gcrVVMFPOzY=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/lestrrat-go/dsig-secp256k1@v1.0.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/dsig-secp256k1/@v/v1.0.0.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/httpcc",
+    "version": "v1.0.1",
+    "sum": "h1:ydWCStUeJLkpYyjLDHihupbn2tYmZ7m22BGkcvZZrIE=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/httpcc@v1.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/httpcc/@v/v1.0.1.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/httprc/v3",
+    "version": "v3.0.6",
+    "sum": "h1:4FpLQ18KK/ypPbVU3NLWJNRvH3kcYiqKqWfKGqNWxxI=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/httprc/v3@v3.0.6/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/httprc/v3/@v/v3.0.6.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/jwx/v3",
+    "version": "v3.4.0",
+    "sum": "h1:2YSO4sfAj+M90XUuEJZsMibRNpoh1KXP1iL+C/tFebg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/jwx/v3@v3.4.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/jwx/v3/@v/v3.4.0.zip"
+  },
+  {
+    "path": "github.com/lestrrat-go/option/v2",
+    "version": "v2.0.0",
+    "sum": "h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLOcID3Ss=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/lestrrat-go/option/v2@v2.0.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/lestrrat-go/option/v2/@v/v2.0.0.zip"
+  },
+  {
+    "path": "github.com/maruel/natural",
+    "version": "v1.3.0",
+    "sum": "h1:VsmCsBmEyrR46RomtgHs5hbKADGRVtliHTyCOLFBpsg=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/maruel/natural@v1.3.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/maruel/natural/@v/v1.3.0.zip"
+  },
+  {
+    "path": "github.com/mattn/go-sqlite3",
+    "version": "v1.14.53",
+    "sum": "h1:mnTM0owzUMrKuLo+0w51NUiB0ir2Fo7kFXlPt/l3BGs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/mattn/go-sqlite3@v1.14.53/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.53.zip"
+  },
+  {
+    "path": "github.com/mfridman/interpolate",
+    "version": "v0.2.0",
+    "sum": "h1:HM9ID8p6CUxoMJX+fECOtGQ2Mu7TW/GIMPyu48nnvUg=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/mfridman/interpolate@v0.2.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/mfridman/interpolate/@v/v0.2.0.zip"
+  },
+  {
+    "path": "github.com/microcosm-cc/bluemonday",
+    "version": "v1.0.27",
+    "sum": "h1:MpEUotklkwCSLeH+Qdx1VJgNqLlpY2KXwXFM08ygZfk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/microcosm-cc/bluemonday@v1.0.27/LICENSE.md"
+    ],
+    "source": "https://proxy.golang.org/github.com/microcosm-cc/bluemonday/@v/v1.0.27.zip"
+  },
+  {
+    "path": "github.com/mileusna/useragent",
+    "version": "v1.3.5",
+    "sum": "h1:SJM5NzBmh/hO+4LGeATKpaEX9+b4vcGg2qXGLiNGDws=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/mileusna/useragent@v1.3.5/LICENSE.md"
+    ],
+    "source": "https://proxy.golang.org/github.com/mileusna/useragent/@v/v1.3.5.zip"
+  },
+  {
+    "path": "github.com/mitchellh/go-wordwrap",
+    "version": "v1.0.1",
+    "sum": "h1:TLuKupo69TCn6TQSyGxwI1EblZZEsQ0vMlAFQflz0v0=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/mitchellh/go-wordwrap@v1.0.1/LICENSE.md"
+    ],
+    "source": "https://proxy.golang.org/github.com/mitchellh/go-wordwrap/@v/v1.0.1.zip"
+  },
+  {
+    "path": "github.com/munnerz/goautoneg",
+    "version": "v0.0.0-20191010083416-a7dc8b61c822",
+    "sum": "h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/munnerz/goautoneg/@v/v0.0.0-20191010083416-a7dc8b61c822.zip"
+  },
+  {
+    "path": "github.com/navidrome/navidrome/plugins/pdk/go",
+    "version": "v0.0.0-20260303204839-f03ca44a8ec4",
+    "sum": "h1:LgSTogYiu31eQF8BMh3fDuIcZ82chzIZDi/U/HZYYbA=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/navidrome/navidrome/plugins/pdk/go@v0.0.0-20260303204839-f03ca44a8ec4/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/navidrome/navidrome/plugins/pdk/go/@v/v0.0.0-20260303204839-f03ca44a8ec4.zip"
+  },
+  {
+    "path": "github.com/oapi-codegen/runtime",
+    "version": "v1.9.1",
+    "sum": "h1:77xKS3fIvTBRSCivMyY79002dqH1SMCunGjm/vB9eXY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/oapi-codegen/runtime@v1.9.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/oapi-codegen/runtime/@v/v1.9.1.zip"
+  },
+  {
+    "path": "github.com/ogier/pflag",
+    "version": "v0.0.1",
+    "sum": "h1:RW6JSWSu/RkSatfcLtogGfFgpim5p7ARQ10ECk5O750=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/ogier/pflag@v0.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/ogier/pflag/@v/v0.0.1.zip"
+  },
+  {
+    "path": "github.com/onsi/ginkgo/v2",
+    "version": "v2.28.1",
+    "sum": "h1:S4hj+HbZp40fNKuLUQOYLDgZLwNUVn19N3Atb98NCyI=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/onsi/ginkgo/v2@v2.28.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.28.1.zip"
+  },
+  {
+    "path": "github.com/onsi/ginkgo/v2",
+    "version": "v2.34.0",
+    "sum": "h1:aN3Us823mHHTSWMIi8WIQTdYuSPhl2lWY46E/w3SiAk=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/onsi/ginkgo/v2@v2.34.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.34.0.zip"
+  },
+  {
+    "path": "github.com/onsi/gomega",
+    "version": "v1.39.1",
+    "sum": "h1:1IJLAad4zjPn2PsnhH70V4DKRFlrCzGBNrNaru+Vf28=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/onsi/gomega@v1.39.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.39.1.zip"
+  },
+  {
+    "path": "github.com/onsi/gomega",
+    "version": "v1.44.0",
+    "sum": "h1:eAiGl3Pw5jz5GQdDff0BcxYpAX1JxW8xD7mFUuwNfZQ=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/onsi/gomega@v1.44.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.44.0.zip"
+  },
+  {
+    "path": "github.com/pelletier/go-toml/v2",
+    "version": "v2.4.3",
+    "sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/pelletier/go-toml/v2@v2.4.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/pelletier/go-toml/v2/@v/v2.4.3.zip"
+  },
+  {
+    "path": "github.com/pkg/errors",
+    "version": "v0.9.1",
+    "sum": "h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/pkg/errors@v0.9.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+  },
+  {
+    "path": "github.com/pmezard/go-difflib",
+    "version": "v1.0.0",
+    "sum": "h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/pmezard/go-difflib@v1.0.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+  },
+  {
+    "path": "github.com/pocketbase/dbx",
+    "version": "v1.12.0",
+    "sum": "h1:/oLErM+A0b4xI0PWTGPqSDVjzix48PqI/bng2l0PzoA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/pocketbase/dbx@v1.12.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/pocketbase/dbx/@v/v1.12.0.zip"
+  },
+  {
+    "path": "github.com/pressly/goose/v3",
+    "version": "v3.30.2",
+    "sum": "h1:BybLz+oUOSFZcyEa5J8Mn8CCafx9/9pG7ga9bAHCgM4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/pressly/goose/v3@v3.30.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/pressly/goose/v3/@v/v3.30.2.zip"
+  },
+  {
+    "path": "github.com/prometheus/client_golang",
+    "version": "v1.25.0",
+    "sum": "h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/prometheus/client_golang@v1.25.0/LICENSE",
+      "go/github.com/prometheus/client_golang@v1.25.0/NOTICE",
+      "go/github.com/prometheus/client_golang@v1.25.0/internal/github.com/golang/gddo/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.25.0.zip"
+  },
+  {
+    "path": "github.com/prometheus/client_model",
+    "version": "v0.6.3",
+    "sum": "h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/prometheus/client_model@v0.6.3/LICENSE",
+      "go/github.com/prometheus/client_model@v0.6.3/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.3.zip"
+  },
+  {
+    "path": "github.com/prometheus/common",
+    "version": "v0.72.0",
+    "sum": "h1:tAYsE+sPJxIncDAobm4H5aQjmox9ZxEIIqPbiffa8G4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/prometheus/common@v0.72.0/LICENSE",
+      "go/github.com/prometheus/common@v0.72.0/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/github.com/prometheus/common/@v/v0.72.0.zip"
+  },
+  {
+    "path": "github.com/prometheus/procfs",
+    "version": "v0.23.0",
+    "sum": "h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH/o4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/prometheus/procfs@v0.23.0/LICENSE",
+      "go/github.com/prometheus/procfs@v0.23.0/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.23.0.zip"
+  },
+  {
+    "path": "github.com/rjeczalik/notify",
+    "version": "v0.9.3",
+    "sum": "h1:6rJAzHTGKXGj76sbRgDiDcYj/HniypXmSJo1SWakZeY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/rjeczalik/notify@v0.9.3/LICENSE",
+      "go/github.com/rjeczalik/notify@v0.9.3/AUTHORS"
+    ],
+    "source": "https://proxy.golang.org/github.com/rjeczalik/notify/@v/v0.9.3.zip"
+  },
+  {
+    "path": "github.com/robfig/cron/v3",
+    "version": "v3.0.1",
+    "sum": "h1:WdRxkvbJztn8LMz/QEvLN5sBU+xKpSqwwUO1Pjr4qDs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/robfig/cron/v3@v3.0.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/robfig/cron/v3/@v/v3.0.1.zip"
+  },
+  {
+    "path": "github.com/rogpeppe/go-internal",
+    "version": "v1.16.0",
+    "sum": "h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/rogpeppe/go-internal@v1.16.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.16.0.zip"
+  },
+  {
+    "path": "github.com/sabhiram/go-gitignore",
+    "version": "v0.0.0-20210923224102-525f6e181f06",
+    "sum": "h1:OkMGxebDjyw0ULyrTYWeN0UNCCkmCWfjPnIA2W6oviI=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/sabhiram/go-gitignore@v0.0.0-20210923224102-525f6e181f06/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/sabhiram/go-gitignore/@v/v0.0.0-20210923224102-525f6e181f06.zip"
+  },
+  {
+    "path": "github.com/sagikazarmark/locafero",
+    "version": "v0.12.0",
+    "sum": "h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/sagikazarmark/locafero@v0.12.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/sagikazarmark/locafero/@v/v0.12.0.zip"
+  },
+  {
+    "path": "github.com/sanity-io/litter",
+    "version": "v1.5.8",
+    "sum": "h1:uM/2lKrWdGbRXDrIq08Lh9XtVYoeGtcQxk9rtQ7+rYg=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/sanity-io/litter@v1.5.8/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/sanity-io/litter/@v/v1.5.8.zip"
+  },
+  {
+    "path": "github.com/santhosh-tekuri/jsonschema/v6",
+    "version": "v6.0.3",
+    "sum": "h1:1EYB5IzjZawrrnELUi78f9fPu57HuXjmddZPjrls/28=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/santhosh-tekuri/jsonschema/v6/@v/v6.0.3.zip"
+  },
+  {
+    "path": "github.com/segmentio/asm",
+    "version": "v1.2.1",
+    "sum": "h1:DTNbBqs57ioxAD4PrArqftgypG4/qNpXoJx8TVXxPR0=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/segmentio/asm@v1.2.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.2.1.zip"
+  },
+  {
+    "path": "github.com/sirupsen/logrus",
+    "version": "v1.10.2",
+    "sum": "h1:G2SED73/qrAu6YwbdxOD6peLkCBI3z7L+ykJFTXJBBo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/sirupsen/logrus@v1.10.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+  },
+  {
+    "path": "github.com/sosodev/duration",
+    "version": "v1.3.1",
+    "sum": "h1:qtHBDMQ6lvMQsL15g4aopM4HEfOaYuhWBw3NPTtlqq4=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/sosodev/duration@v1.3.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/sosodev/duration/@v/v1.3.1.zip"
+  },
+  {
+    "path": "github.com/spf13/afero",
+    "version": "v1.15.0",
+    "sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/spf13/afero@v1.15.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/spf13/afero/@v/v1.15.0.zip"
+  },
+  {
+    "path": "github.com/spf13/cast",
+    "version": "v1.10.0",
+    "sum": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/spf13/cast@v1.10.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/spf13/cast/@v/v1.10.0.zip"
+  },
+  {
+    "path": "github.com/spf13/cobra",
+    "version": "v1.10.2",
+    "sum": "h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/spf13/cobra@v1.10.2/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.2.zip"
+  },
+  {
+    "path": "github.com/spf13/pflag",
+    "version": "v1.0.10",
+    "sum": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/spf13/pflag@v1.0.10/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip"
+  },
+  {
+    "path": "github.com/spf13/viper",
+    "version": "v1.21.0",
+    "sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/spf13/viper@v1.21.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/spf13/viper/@v/v1.21.0.zip"
+  },
+  {
+    "path": "github.com/stretchr/objx",
+    "version": "v0.5.2",
+    "sum": "h1:xuMeJ0Sdp5ZMRXx/aWO6RZxdr3beISkG5/G/aIRr3pY=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/stretchr/objx@v0.5.2/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.2.zip"
+  },
+  {
+    "path": "github.com/stretchr/objx",
+    "version": "v0.5.3",
+    "sum": "h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/stretchr/objx@v0.5.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.3.zip"
+  },
+  {
+    "path": "github.com/stretchr/testify",
+    "version": "v1.11.1",
+    "sum": "h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/stretchr/testify@v1.11.1/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.zip"
+  },
+  {
+    "path": "github.com/stretchr/testify",
+    "version": "v1.12.1",
+    "sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/github.com/stretchr/testify@v1.12.1/LICENSE",
+      "go/github.com/stretchr/testify@v1.12.1/internal/spew/LICENSE",
+      "go/github.com/stretchr/testify@v1.12.1/internal/difflib/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+  },
+  {
+    "path": "github.com/subosito/gotenv",
+    "version": "v1.6.0",
+    "sum": "h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/subosito/gotenv@v1.6.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/subosito/gotenv/@v/v1.6.0.zip"
+  },
+  {
+    "path": "github.com/tetratelabs/wabin",
+    "version": "v0.0.0-20230304001439-f6f874872834",
+    "sum": "h1:ZF+QBjOI+tILZjBaFj3HgFonKXUcwgJ4djLb6i42S3Q=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/tetratelabs/wabin@v0.0.0-20230304001439-f6f874872834/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/tetratelabs/wabin/@v/v0.0.0-20230304001439-f6f874872834.zip"
+  },
+  {
+    "path": "github.com/tetratelabs/wazero",
+    "version": "v1.12.0",
+    "sum": "h1:DuWcpNu/FzgEXgGBDp8J1Spc+CWOvvtvVyjKlaZopYU=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/tetratelabs/wazero@v1.12.0/LICENSE",
+      "go/github.com/tetratelabs/wazero@v1.12.0/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.12.0.zip"
+  },
+  {
+    "path": "github.com/unrolled/secure",
+    "version": "v1.18.0",
+    "sum": "h1:NfL/H0WI3KLnW9fp6OuTSQ7hHArfnRri/9hddUT9Acs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/unrolled/secure@v1.18.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/unrolled/secure/@v/v1.18.0.zip"
+  },
+  {
+    "path": "github.com/valyala/fastjson",
+    "version": "v1.6.10",
+    "sum": "h1:/yjJg8jaVQdYR3arGxPE2X5z89xrlhS0eGXdv+ADTh4=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/valyala/fastjson@v1.6.10/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/valyala/fastjson/@v/v1.6.10.zip"
+  },
+  {
+    "path": "github.com/xrash/smetrics",
+    "version": "v0.0.0-20261013231157-39c47d93efba",
+    "sum": "h1:tXo8fNGjrZLpWGM8lqTozHJj36oppn3p0En+ZiE6Jwo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/xrash/smetrics@v0.0.0-20261013231157-39c47d93efba/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/xrash/smetrics/@v/v0.0.0-20261013231157-39c47d93efba.zip"
+  },
+  {
+    "path": "github.com/zeebo/xxh3",
+    "version": "v1.1.0",
+    "sum": "h1:s7DLGDK45Dyfg7++yxI0khrfwq9661w9EN78eP/UZVs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/github.com/zeebo/xxh3@v1.1.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/github.com/zeebo/xxh3/@v/v1.1.0.zip"
+  },
+  {
+    "path": "go.opentelemetry.io/proto/otlp",
+    "version": "v1.11.0",
+    "sum": "h1:5rrYs0Ykyj50sdU/JU0x8etU+LubXWb+gED6TbEdMIk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/go.opentelemetry.io/proto/otlp@v1.11.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/go.opentelemetry.io/proto/otlp/@v/v1.11.0.zip"
+  },
+  {
+    "path": "go.uber.org/goleak",
+    "version": "v1.3.0",
+    "sum": "h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/go.uber.org/goleak@v1.3.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.zip"
+  },
+  {
+    "path": "go.uber.org/multierr",
+    "version": "v1.11.0",
+    "sum": "h1:blXXJkSxSSfBVBlC76pxqeO+LN3aDfLQo+309xJstO0=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/go.uber.org/multierr@v1.11.0/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/go.uber.org/multierr/@v/v1.11.0.zip"
+  },
+  {
+    "path": "go.yaml.in/yaml/v3",
+    "version": "v3.0.4",
+    "sum": "h1:tfq32ie2Jv2UxXFdLJdh3jXuOzWiL1fo0bu/FbuKpbc=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/go.yaml.in/yaml/v3@v3.0.4/LICENSE",
+      "go/go.yaml.in/yaml/v3@v3.0.4/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.zip"
+  },
+  {
+    "path": "go.yaml.in/yaml/v3",
+    "version": "v3.0.6",
+    "sum": "h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/go.yaml.in/yaml/v3@v3.0.6/LICENSE",
+      "go/go.yaml.in/yaml/v3@v3.0.6/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.6.zip"
+  },
+  {
+    "path": "go.yaml.in/yaml/v4",
+    "version": "v4.0.0",
+    "sum": "h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/go.yaml.in/yaml/v4@v4.0.0/LICENSE",
+      "go/go.yaml.in/yaml/v4@v4.0.0/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/go.yaml.in/yaml/v4/@v/v4.0.0.zip"
+  },
+  {
+    "path": "golang.org/x/image",
+    "version": "v0.48.0",
+    "sum": "h1:1AvuPcuoOTJpA7s4VZ5umrb90T3So0rkB/bSGmxkxik=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/image@v0.48.0/PATENTS",
+      "go/golang.org/x/image@v0.48.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/image/@v/v0.48.0.zip"
+  },
+  {
+    "path": "golang.org/x/mod",
+    "version": "v0.32.0",
+    "sum": "h1:9F4d3PHLljb6x//jOyokMv3eX+YDeepZSEo3mFJy93c=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/mod@v0.32.0/PATENTS",
+      "go/golang.org/x/mod@v0.32.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/mod/@v/v0.32.0.zip"
+  },
+  {
+    "path": "golang.org/x/mod",
+    "version": "v0.42.0",
+    "sum": "h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/mod@v0.42.0/PATENTS",
+      "go/golang.org/x/mod@v0.42.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/mod/@v/v0.42.0.zip"
+  },
+  {
+    "path": "golang.org/x/net",
+    "version": "v0.49.0",
+    "sum": "h1:eeHFmOGUTtaaPSGNmjBKpbng9MulQsJURQUAfUwY++o=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/net@v0.49.0/PATENTS",
+      "go/golang.org/x/net@v0.49.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/net/@v/v0.49.0.zip"
+  },
+  {
+    "path": "golang.org/x/net",
+    "version": "v0.63.0",
+    "sum": "h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/net@v0.63.0/PATENTS",
+      "go/golang.org/x/net@v0.63.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip"
+  },
+  {
+    "path": "golang.org/x/sync",
+    "version": "v0.19.0",
+    "sum": "h1:vV+1eWNmZ5geRlYjzm2adRgW2/mcpevXNg50YZtPCE4=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/sync@v0.19.0/PATENTS",
+      "go/golang.org/x/sync@v0.19.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/sync/@v/v0.19.0.zip"
+  },
+  {
+    "path": "golang.org/x/sync",
+    "version": "v0.25.0",
+    "sum": "h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/sync@v0.25.0/PATENTS",
+      "go/golang.org/x/sync@v0.25.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.zip"
+  },
+  {
+    "path": "golang.org/x/sys",
+    "version": "v0.40.0",
+    "sum": "h1:DBZZqJ2Rkml6QMQsZywtnjnnGvHza6BTfYFWY9kjEWQ=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/sys@v0.40.0/PATENTS",
+      "go/golang.org/x/sys@v0.40.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/sys/@v/v0.40.0.zip"
+  },
+  {
+    "path": "golang.org/x/sys",
+    "version": "v0.50.0",
+    "sum": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/sys@v0.50.0/PATENTS",
+      "go/golang.org/x/sys@v0.50.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip"
+  },
+  {
+    "path": "golang.org/x/telemetry",
+    "version": "v0.0.0-20261009151841-97e8ea77aa2a",
+    "sum": "h1:wnveMBKHwx8/nIb8WYT5P9vtefdXOvIWxzycCkc5n6Q=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/telemetry@v0.0.0-20261009151841-97e8ea77aa2a/PATENTS",
+      "go/golang.org/x/telemetry@v0.0.0-20261009151841-97e8ea77aa2a/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20261009151841-97e8ea77aa2a.zip"
+  },
+  {
+    "path": "golang.org/x/term",
+    "version": "v0.48.0",
+    "sum": "h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/term@v0.48.0/PATENTS",
+      "go/golang.org/x/term@v0.48.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.zip"
+  },
+  {
+    "path": "golang.org/x/text",
+    "version": "v0.33.0",
+    "sum": "h1:B3njUFyqtHDUI5jMn1YIr5B0IE2U0qck04r6d4KPAxE=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/text@v0.33.0/PATENTS",
+      "go/golang.org/x/text@v0.33.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/text/@v/v0.33.0.zip"
+  },
+  {
+    "path": "golang.org/x/text",
+    "version": "v0.44.0",
+    "sum": "h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/text@v0.44.0/PATENTS",
+      "go/golang.org/x/text@v0.44.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip"
+  },
+  {
+    "path": "golang.org/x/time",
+    "version": "v0.16.0",
+    "sum": "h1:vMb6ptszcQMkcwiRTAuNNU50gom6++Q/6gY2hDM6VDE=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/golang.org/x/time@v0.16.0/PATENTS",
+      "go/golang.org/x/time@v0.16.0/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/time/@v/v0.16.0.zip"
+  },
+  {
+    "path": "golang.org/x/tools",
+    "version": "v0.41.0",
+    "sum": "h1:a9b8iMweWG+S0OBnlU36rzLp20z1Rp10w+IY2czHTQc=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/tools@v0.41.0/PATENTS",
+      "go/golang.org/x/tools@v0.41.0/LICENSE",
+      "go/golang.org/x/tools@v0.41.0/copyright/copyright.go",
+      "go/golang.org/x/tools@v0.41.0/copyright/copyright_test.go"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/tools/@v/v0.41.0.zip"
+  },
+  {
+    "path": "golang.org/x/tools",
+    "version": "v0.52.0",
+    "sum": "h1:ryxg4U63oaUYk7uOLTF37n43f4qgtGvqV4Ioit1BaEs=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/golang.org/x/tools@v0.52.0/PATENTS",
+      "go/golang.org/x/tools@v0.52.0/LICENSE",
+      "go/golang.org/x/tools@v0.52.0/copyright/copyright.go",
+      "go/golang.org/x/tools@v0.52.0/copyright/copyright_test.go"
+    ],
+    "source": "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.zip"
+  },
+  {
+    "path": "google.golang.org/protobuf",
+    "version": "v1.36.12",
+    "sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/google.golang.org/protobuf@v1.36.12/PATENTS",
+      "go/google.golang.org/protobuf@v1.36.12/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip"
+  },
+  {
+    "path": "gopkg.in/ini.v1",
+    "version": "v1.67.3",
+    "sum": "h1:iM9Lhz5MRSGhHVGGwCuzG9KO8PoirCXj/m/qTmOJJQw=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/gopkg.in/ini.v1@v1.67.3/LICENSE"
+    ],
+    "source": "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.3.zip"
+  },
+  {
+    "path": "gopkg.in/natefinch/npipe.v2",
+    "version": "v2.0.0-20160621034901-c1b8fa8bdcce",
+    "sum": "h1:+JknDZhAj8YMt7GC73Ei8pv4MzjDUNPHgQWJdtMAaDU=",
+    "linked_in_upstream_binary": false,
+    "notices": [
+      "go/gopkg.in/natefinch/npipe.v2@v2.0.0-20160621034901-c1b8fa8bdcce/LICENSE.txt"
+    ],
+    "source": "https://proxy.golang.org/gopkg.in/natefinch/npipe.v2/@v/v2.0.0-20160621034901-c1b8fa8bdcce.zip"
+  },
+  {
+    "path": "gopkg.in/yaml.v3",
+    "version": "v3.0.1",
+    "sum": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=",
+    "linked_in_upstream_binary": true,
+    "notices": [
+      "go/gopkg.in/yaml.v3@v3.0.1/LICENSE",
+      "go/gopkg.in/yaml.v3@v3.0.1/NOTICE"
+    ],
+    "source": "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+  }
+]

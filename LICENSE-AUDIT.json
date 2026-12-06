@@ -1,0 +1,1962 @@
+{
+  "audit_date": "2026-12-06",
+  "decision": "BLOCKED",
+  "scope": "Candidate 0.65.0.1 only; technical license/source review, not a legal certification",
+  "package_sha256": "41f34b7f20133aea43a03553bf62825ecba044b59f209598375a723d1e352963",
+  "binary_sha256": "5b2f75e996207354535dec7cc2bdeed3d8fd5321c9e08d814a837139f8ada8df",
+  "binary_identical_to_official_archive": true,
+  "upstream_commit": "b2debbb31c4c75cfede0c9f757c1abd03de476d4",
+  "plugin_sha256": "3682751e72caa5cc46b3f7ab70de70ea026f0a38a47f780b2d2b4922ed0ad154",
+  "plugin_manifest": {
+    "$schema": "https://raw.githubusercontent.com/navidrome/navidrome/refs/heads/master/plugins/manifest-schema.json",
+    "name": "Apple Music Metadata Agent",
+    "author": "Navidrome Team",
+    "version": "0.2.0",
+    "description": "Fetches artist and album metadata from Apple Music using free iTunes/Apple Music endpoints",
+    "website": "https://github.com/navidrome/apple-music-plugin",
+    "config": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "cache_ttl_days": {
+            "type": "integer",
+            "title": "Cache TTL (days)",
+            "description": "How long to cache scraped metadata before re-fetching",
+            "default": 7
+          },
+          "countries": {
+            "type": "string",
+            "title": "Countries",
+            "description": "Comma-separated list of two-letter ISO country codes for Apple Music storefronts, tried in order until content is found. Controls the language of artist biographies (e.g., 'br' returns Portuguese, 'de' returns German).",
+            "default": "us"
+          },
+          "enable_artist_url": {
+            "type": "boolean",
+            "title": "Artist URL",
+            "default": true
+          },
+          "enable_artist_biography": {
+            "type": "boolean",
+            "title": "Artist Biography",
+            "default": true
+          },
+          "enable_artist_images": {
+            "type": "boolean",
+            "title": "Artist Images",
+            "default": true
+          },
+          "enable_similar_artists": {
+            "type": "boolean",
+            "title": "Similar Artists",
+            "default": true
+          },
+          "enable_top_songs": {
+            "type": "boolean",
+            "title": "Top Songs",
+            "default": true
+          },
+          "enable_album_images": {
+            "type": "boolean",
+            "title": "Album Images",
+            "default": false
+          },
+          "enable_album_info": {
+            "type": "boolean",
+            "title": "Album Info",
+            "default": true
+          }
+        }
+      },
+      "uiSchema": {
+        "type": "VerticalLayout",
+        "elements": [
+          {
+            "type": "HorizontalLayout",
+            "elements": [
+              {
+                "type": "Control",
+                "scope": "#/properties/countries",
+                "options": {
+                  "size": 9
+                }
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/cache_ttl_days",
+                "options": {
+                  "size": 3
+                }
+              }
+            ]
+          },
+          {
+            "type": "Label",
+            "text": "Capabilities"
+          },
+          {
+            "type": "HorizontalLayout",
+            "elements": [
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_artist_url"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_artist_biography"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_artist_images"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_similar_artists"
+              }
+            ]
+          },
+          {
+            "type": "HorizontalLayout",
+            "elements": [
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_top_songs"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_album_images"
+              },
+              {
+                "type": "Control",
+                "scope": "#/properties/enable_album_info"
+              },
+              {
+                "type": "Label",
+                "text": ""
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "permissions": {
+      "http": {
+        "reason": "Fetch artist metadata from iTunes API and Apple Music web pages",
+        "requiredHosts": [
+          "itunes.apple.com",
+          "music.apple.com"
+        ]
+      },
+      "kvstore": {
+        "reason": "Cache artist ID mappings and scraped metadata to reduce API calls",
+        "maxSize": "10MB"
+      }
+    }
+  },
+  "go_modules_fetched": 151,
+  "go_modules_linked_in_binary": 100,
+  "go_linked_modules_with_verified_source_checksums": [
+    {
+      "path": "github.com/Masterminds/squirrel",
+      "version": "v1.5.4",
+      "sum": "h1:uUcX/aBc8O7Fg9kaISIUsHXdKuqehiXAMQTYX8afzqM="
+    },
+    {
+      "path": "github.com/andybalholm/cascadia",
+      "version": "v1.3.5",
+      "sum": "h1:RLjq12WJy58dN6eCIQrz0bAGZkztHWsEPFxP53Y7Ms8="
+    },
+    {
+      "path": "github.com/apapsch/go-jsonmerge/v2",
+      "version": "v2.0.0",
+      "sum": "h1:axGnT1gRIfimI7gJifB699GoE/oq+F2MU7Dml6nw9rQ="
+    },
+    {
+      "path": "github.com/aymerick/douceur",
+      "version": "v0.2.0",
+      "sum": "h1:Mv+mAeH1Q+n9Fr+oyamOlAkUNPWPlA8PPGR0QAaYuPk="
+    },
+    {
+      "path": "github.com/beorn7/perks",
+      "version": "v1.0.1",
+      "sum": "h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM="
+    },
+    {
+      "path": "github.com/bmatcuk/doublestar/v4",
+      "version": "v4.10.7",
+      "sum": "h1:zcFCzVP2tosKRCXLXISX2dQ9YWXAvB3u7bhc1CDLc64="
+    },
+    {
+      "path": "github.com/cespare/xxhash/v2",
+      "version": "v2.3.0",
+      "sum": "h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs="
+    },
+    {
+      "path": "github.com/deluan/rest",
+      "version": "v1.0.1",
+      "sum": "h1:Enuzzfd88C1/lG6Jqr2NgRreJoClaFuWcOuspeKWHZ8="
+    },
+    {
+      "path": "github.com/deluan/sanitize",
+      "version": "v0.0.0-20241120162836-fdfd8fdfaa55",
+      "sum": "h1:wSCnggTs2f2ji6nFwQmfwgINcmSMj0xF0oHnoyRSPe4="
+    },
+    {
+      "path": "github.com/dexterlb/mpvipc",
+      "version": "v0.0.0-20260722094525-0cf47d745b36",
+      "sum": "h1:KtPfdSST6e0vJbMzMmVqPa5mO1u8vMBlybRCW2ieXpA="
+    },
+    {
+      "path": "github.com/djherbis/atime",
+      "version": "v1.1.0",
+      "sum": "h1:rgwVbP/5by8BvvjBNrbh64Qz33idKT3pSnMSJsxhi0g="
+    },
+    {
+      "path": "github.com/djherbis/fscache",
+      "version": "v0.10.2-0.20260829235704-6d85d5878c22",
+      "sum": "h1:GNKxzBirvK9arfVRGVebhFYBp3tnOZG3nlIog6N5/6I="
+    },
+    {
+      "path": "github.com/djherbis/stream",
+      "version": "v1.5.2",
+      "sum": "h1:6bKPjb0H6E7HDQM7OcYoRbJHM0bk22ttLA/tlBYnXMQ="
+    },
+    {
+      "path": "github.com/djherbis/times",
+      "version": "v1.6.0",
+      "sum": "h1:w2ctJ92J8fBvWPxugmXIv7Nz7Q3iDMKNx9v5ocVH20c="
+    },
+    {
+      "path": "github.com/dustin/go-humanize",
+      "version": "v1.1.0",
+      "sum": "h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg="
+    },
+    {
+      "path": "github.com/dylibso/observe-sdk/go",
+      "version": "v0.0.0-20240828172851-9145d8ad07e1",
+      "sum": "h1:idfl8M8rPW93NehFw5H1qqH8yG158t5POr+LX9avbJY="
+    },
+    {
+      "path": "github.com/ebitengine/purego",
+      "version": "v0.11.1",
+      "sum": "h1:2zpWRSQNVKN4eKsKO9eM1ILDgWfYMY9GwqRmK6XeQ/0="
+    },
+    {
+      "path": "github.com/extism/go-sdk",
+      "version": "v1.7.1",
+      "sum": "h1:lWJos6uY+tRFdlIHR+SJjwFDApY7OypS/2nMhiVQ9Sw="
+    },
+    {
+      "path": "github.com/fatih/structs",
+      "version": "v1.1.0",
+      "sum": "h1:Q7juDM0QtcnhCpeyLGQKyg4TOIghuNXrkL32pHAUMxo="
+    },
+    {
+      "path": "github.com/fsnotify/fsnotify",
+      "version": "v1.10.1",
+      "sum": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho="
+    },
+    {
+      "path": "github.com/gen2brain/webp",
+      "version": "v0.6.4",
+      "sum": "h1:SUDdmxADOAiPQ+5ylNmuHhuYf2dOi0KgKZHL5vpVCNU="
+    },
+    {
+      "path": "github.com/getkin/kin-openapi",
+      "version": "v0.153.0",
+      "sum": "h1:Qo4qWW+Pj8o90LUTE6MDyG5TJAtWnfvrcWOBcWg7eBw="
+    },
+    {
+      "path": "github.com/go-chi/chi/v5",
+      "version": "v5.5.0",
+      "sum": "h1:xdKQ1dJmVJsmgahrXSKhUx8NyVPzpwdlyrrQFpMPJgg="
+    },
+    {
+      "path": "github.com/go-chi/cors",
+      "version": "v1.2.2",
+      "sum": "h1:Jmey33TE+b+rB7fT8MUy1u0I4L+NARQlK6LhzKPSyQE="
+    },
+    {
+      "path": "github.com/go-chi/httprate",
+      "version": "v0.16.1",
+      "sum": "h1:q2M8FmDsI4oEr1oRX43N+VeA0Ujd1tb/EasrSzXy87o="
+    },
+    {
+      "path": "github.com/go-chi/jwtauth/v5",
+      "version": "v5.4.0",
+      "sum": "h1:Ieh0xMJsFvqylqJ02/mQHKzbbKO9DYNBh4DPKCwTwYI="
+    },
+    {
+      "path": "github.com/go-openapi/jsonpointer",
+      "version": "v0.22.5",
+      "sum": "h1:8on/0Yp4uTb9f4XvTrM2+1CPrV05QPZXu+rvu2o9jcA="
+    },
+    {
+      "path": "github.com/go-openapi/swag/jsonname",
+      "version": "v0.25.5",
+      "sum": "h1:8p150i44rv/Drip4vWI3kGi9+4W9TdI3US3uUYSFhSo="
+    },
+    {
+      "path": "github.com/go-viper/encoding/ini",
+      "version": "v0.1.1",
+      "sum": "h1:MVWY7B2XNw7lnOqHutGRc97bF3rP7omOdgjdMPAJgbs="
+    },
+    {
+      "path": "github.com/go-viper/mapstructure/v2",
+      "version": "v2.5.0",
+      "sum": "h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro="
+    },
+    {
+      "path": "github.com/gobwas/glob",
+      "version": "v1.0.0",
+      "sum": "h1:p+FKbLEIsK1yZ39/OINwFvqNb5oyPY4H8xcy6uYu8dg="
+    },
+    {
+      "path": "github.com/gohugoio/hashstructure",
+      "version": "v1.1.0",
+      "sum": "h1:38yUfZBca6qXSbUpteLhjDGLNskclHaguFBYpjaRjf4="
+    },
+    {
+      "path": "github.com/google/go-pipeline",
+      "version": "v0.0.0-20230411140531-6cbedfc1d3fc",
+      "sum": "h1:hd+uUVsB1vdxohPneMrhGH2YfQuH5hRIK9u4/XCeUtw="
+    },
+    {
+      "path": "github.com/google/uuid",
+      "version": "v1.6.0",
+      "sum": "h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0="
+    },
+    {
+      "path": "github.com/google/wire",
+      "version": "v0.7.0",
+      "sum": "h1:JxUKI6+CVBgCO2WToKy/nQk0sS+amI9z9EjVmdaocj4="
+    },
+    {
+      "path": "github.com/gorilla/css",
+      "version": "v1.0.1",
+      "sum": "h1:ntNaBIghp6JmvWnxbZKANoLyuXTPZ4cAMlo6RyhlbO8="
+    },
+    {
+      "path": "github.com/gorilla/websocket",
+      "version": "v1.5.3",
+      "sum": "h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aNNg="
+    },
+    {
+      "path": "github.com/hashicorp/errwrap",
+      "version": "v1.1.0",
+      "sum": "h1:OxrOeh75EUXMY8TBjag2fzXGZ40LB6IKw45YeGUDY2I="
+    },
+    {
+      "path": "github.com/hashicorp/go-multierror",
+      "version": "v1.1.1",
+      "sum": "h1:H5DkEtf6CXdFp0N0Em5UCwQpXMWke8IA0+lD48awMYo="
+    },
+    {
+      "path": "github.com/ianlancetaylor/demangle",
+      "version": "v0.0.0-20260724033716-83e58baca724",
+      "sum": "h1:QixF8Mcbe87ET7pK/fPbBJ9GXFddmEY8yYMepzMzo30="
+    },
+    {
+      "path": "github.com/jellydator/ttlcache/v3",
+      "version": "v3.4.1",
+      "sum": "h1:bOdXmXiycyK6E6Qjyuj5vl+/vU3SCOoDs8a86NbHjAQ="
+    },
+    {
+      "path": "github.com/kardianos/service",
+      "version": "v1.3.0",
+      "sum": "h1:/LGy+xPP2TM+GLTiCZ2di7cy0Jd/qrawlTUfqKYFdTI="
+    },
+    {
+      "path": "github.com/klauspost/cpuid/v2",
+      "version": "v2.4.0",
+      "sum": "h1:S6Hrbc7+ywsr0r+RLapfGBHfyefhCTwEh3A0tV913Dw="
+    },
+    {
+      "path": "github.com/kr/pretty",
+      "version": "v0.3.1",
+      "sum": "h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE="
+    },
+    {
+      "path": "github.com/kr/text",
+      "version": "v0.2.0",
+      "sum": "h1:5Nx0Ya0ZqY2ygV366QzturHI13Jq95ApcVaJBhpS+AY="
+    },
+    {
+      "path": "github.com/lann/builder",
+      "version": "v0.0.0-20180802200727-47ae307949d0",
+      "sum": "h1:SOEGU9fKiNWd/HOJuq6+3iTQz8KNCLtVX6idSoTLdUw="
+    },
+    {
+      "path": "github.com/lann/ps",
+      "version": "v0.0.0-20150810152359-62de8c46ede0",
+      "sum": "h1:P6pPBnrTSX3DEVR4fDembhRWSsG5rVo6hYhAB/ADZrk="
+    },
+    {
+      "path": "github.com/lestrrat-go/blackmagic",
+      "version": "v1.0.4",
+      "sum": "h1:IwQibdnf8l2KoO+qC3uT4OaTWsW7tuRQXy9TRN9QanA="
+    },
+    {
+      "path": "github.com/lestrrat-go/dsig",
+      "version": "v1.4.0",
+      "sum": "h1:g7LUjK8cT74A5DzBXJI5HzsJuLhoYN0Wzj4nuOMIrH8="
+    },
+    {
+      "path": "github.com/lestrrat-go/httpcc",
+      "version": "v1.0.1",
+      "sum": "h1:ydWCStUeJLkpYyjLDHihupbn2tYmZ7m22BGkcvZZrIE="
+    },
+    {
+      "path": "github.com/lestrrat-go/httprc/v3",
+      "version": "v3.0.6",
+      "sum": "h1:4FpLQ18KK/ypPbVU3NLWJNRvH3kcYiqKqWfKGqNWxxI="
+    },
+    {
+      "path": "github.com/lestrrat-go/jwx/v3",
+      "version": "v3.4.0",
+      "sum": "h1:2YSO4sfAj+M90XUuEJZsMibRNpoh1KXP1iL+C/tFebg="
+    },
+    {
+      "path": "github.com/lestrrat-go/option/v2",
+      "version": "v2.0.0",
+      "sum": "h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLOcID3Ss="
+    },
+    {
+      "path": "github.com/mattn/go-sqlite3",
+      "version": "v1.14.53",
+      "sum": "h1:mnTM0owzUMrKuLo+0w51NUiB0ir2Fo7kFXlPt/l3BGs="
+    },
+    {
+      "path": "github.com/mfridman/interpolate",
+      "version": "v0.2.0",
+      "sum": "h1:HM9ID8p6CUxoMJX+fECOtGQ2Mu7TW/GIMPyu48nnvUg="
+    },
+    {
+      "path": "github.com/microcosm-cc/bluemonday",
+      "version": "v1.0.27",
+      "sum": "h1:MpEUotklkwCSLeH+Qdx1VJgNqLlpY2KXwXFM08ygZfk="
+    },
+    {
+      "path": "github.com/mileusna/useragent",
+      "version": "v1.3.5",
+      "sum": "h1:SJM5NzBmh/hO+4LGeATKpaEX9+b4vcGg2qXGLiNGDws="
+    },
+    {
+      "path": "github.com/munnerz/goautoneg",
+      "version": "v0.0.0-20191010083416-a7dc8b61c822",
+      "sum": "h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA="
+    },
+    {
+      "path": "github.com/oapi-codegen/runtime",
+      "version": "v1.9.1",
+      "sum": "h1:77xKS3fIvTBRSCivMyY79002dqH1SMCunGjm/vB9eXY="
+    },
+    {
+      "path": "github.com/pelletier/go-toml/v2",
+      "version": "v2.4.3",
+      "sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY="
+    },
+    {
+      "path": "github.com/pocketbase/dbx",
+      "version": "v1.12.0",
+      "sum": "h1:/oLErM+A0b4xI0PWTGPqSDVjzix48PqI/bng2l0PzoA="
+    },
+    {
+      "path": "github.com/pressly/goose/v3",
+      "version": "v3.30.2",
+      "sum": "h1:BybLz+oUOSFZcyEa5J8Mn8CCafx9/9pG7ga9bAHCgM4="
+    },
+    {
+      "path": "github.com/prometheus/client_golang",
+      "version": "v1.25.0",
+      "sum": "h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0="
+    },
+    {
+      "path": "github.com/prometheus/client_model",
+      "version": "v0.6.3",
+      "sum": "h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo="
+    },
+    {
+      "path": "github.com/prometheus/common",
+      "version": "v0.72.0",
+      "sum": "h1:tAYsE+sPJxIncDAobm4H5aQjmox9ZxEIIqPbiffa8G4="
+    },
+    {
+      "path": "github.com/prometheus/procfs",
+      "version": "v0.23.0",
+      "sum": "h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH/o4="
+    },
+    {
+      "path": "github.com/rjeczalik/notify",
+      "version": "v0.9.3",
+      "sum": "h1:6rJAzHTGKXGj76sbRgDiDcYj/HniypXmSJo1SWakZeY="
+    },
+    {
+      "path": "github.com/robfig/cron/v3",
+      "version": "v3.0.1",
+      "sum": "h1:WdRxkvbJztn8LMz/QEvLN5sBU+xKpSqwwUO1Pjr4qDs="
+    },
+    {
+      "path": "github.com/rogpeppe/go-internal",
+      "version": "v1.16.0",
+      "sum": "h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g="
+    },
+    {
+      "path": "github.com/sabhiram/go-gitignore",
+      "version": "v0.0.0-20210923224102-525f6e181f06",
+      "sum": "h1:OkMGxebDjyw0ULyrTYWeN0UNCCkmCWfjPnIA2W6oviI="
+    },
+    {
+      "path": "github.com/sagikazarmark/locafero",
+      "version": "v0.12.0",
+      "sum": "h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4="
+    },
+    {
+      "path": "github.com/santhosh-tekuri/jsonschema/v6",
+      "version": "v6.0.3",
+      "sum": "h1:1EYB5IzjZawrrnELUi78f9fPu57HuXjmddZPjrls/28="
+    },
+    {
+      "path": "github.com/sirupsen/logrus",
+      "version": "v1.10.2",
+      "sum": "h1:G2SED73/qrAu6YwbdxOD6peLkCBI3z7L+ykJFTXJBBo="
+    },
+    {
+      "path": "github.com/spf13/afero",
+      "version": "v1.15.0",
+      "sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I="
+    },
+    {
+      "path": "github.com/spf13/cast",
+      "version": "v1.10.0",
+      "sum": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY="
+    },
+    {
+      "path": "github.com/spf13/cobra",
+      "version": "v1.10.2",
+      "sum": "h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU="
+    },
+    {
+      "path": "github.com/spf13/pflag",
+      "version": "v1.0.10",
+      "sum": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk="
+    },
+    {
+      "path": "github.com/spf13/viper",
+      "version": "v1.21.0",
+      "sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU="
+    },
+    {
+      "path": "github.com/subosito/gotenv",
+      "version": "v1.6.0",
+      "sum": "h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8="
+    },
+    {
+      "path": "github.com/tetratelabs/wabin",
+      "version": "v0.0.0-20230304001439-f6f874872834",
+      "sum": "h1:ZF+QBjOI+tILZjBaFj3HgFonKXUcwgJ4djLb6i42S3Q="
+    },
+    {
+      "path": "github.com/tetratelabs/wazero",
+      "version": "v1.12.0",
+      "sum": "h1:DuWcpNu/FzgEXgGBDp8J1Spc+CWOvvtvVyjKlaZopYU="
+    },
+    {
+      "path": "github.com/unrolled/secure",
+      "version": "v1.18.0",
+      "sum": "h1:NfL/H0WI3KLnW9fp6OuTSQ7hHArfnRri/9hddUT9Acs="
+    },
+    {
+      "path": "github.com/valyala/fastjson",
+      "version": "v1.6.10",
+      "sum": "h1:/yjJg8jaVQdYR3arGxPE2X5z89xrlhS0eGXdv+ADTh4="
+    },
+    {
+      "path": "github.com/xrash/smetrics",
+      "version": "v0.0.0-20261013231157-39c47d93efba",
+      "sum": "h1:tXo8fNGjrZLpWGM8lqTozHJj36oppn3p0En+ZiE6Jwo="
+    },
+    {
+      "path": "github.com/zeebo/xxh3",
+      "version": "v1.1.0",
+      "sum": "h1:s7DLGDK45Dyfg7++yxI0khrfwq9661w9EN78eP/UZVs="
+    },
+    {
+      "path": "go.opentelemetry.io/proto/otlp",
+      "version": "v1.11.0",
+      "sum": "h1:5rrYs0Ykyj50sdU/JU0x8etU+LubXWb+gED6TbEdMIk="
+    },
+    {
+      "path": "github.com/deluan/go-taglib",
+      "version": "v0.0.0-20260913142955-d55e0c9353cb",
+      "sum": "h1:CGVY6RtDsqaleUFogGP03m3a/9OKi3ZMDr5nhm51Emk="
+    },
+    {
+      "path": "go.uber.org/multierr",
+      "version": "v1.11.0",
+      "sum": "h1:blXXJkSxSSfBVBlC76pxqeO+LN3aDfLQo+309xJstO0="
+    },
+    {
+      "path": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "sum": "h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM="
+    },
+    {
+      "path": "go.yaml.in/yaml/v4",
+      "version": "v4.0.0",
+      "sum": "h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw="
+    },
+    {
+      "path": "golang.org/x/image",
+      "version": "v0.48.0",
+      "sum": "h1:1AvuPcuoOTJpA7s4VZ5umrb90T3So0rkB/bSGmxkxik="
+    },
+    {
+      "path": "golang.org/x/net",
+      "version": "v0.63.0",
+      "sum": "h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0="
+    },
+    {
+      "path": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "sum": "h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs="
+    },
+    {
+      "path": "golang.org/x/sys",
+      "version": "v0.50.0",
+      "sum": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs="
+    },
+    {
+      "path": "golang.org/x/term",
+      "version": "v0.48.0",
+      "sum": "h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk="
+    },
+    {
+      "path": "golang.org/x/text",
+      "version": "v0.44.0",
+      "sum": "h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo="
+    },
+    {
+      "path": "golang.org/x/time",
+      "version": "v0.16.0",
+      "sum": "h1:vMb6ptszcQMkcwiRTAuNNU50gom6++Q/6gY2hDM6VDE="
+    },
+    {
+      "path": "google.golang.org/protobuf",
+      "version": "v1.36.12",
+      "sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc="
+    },
+    {
+      "path": "gopkg.in/ini.v1",
+      "version": "v1.67.3",
+      "sum": "h1:iM9Lhz5MRSGhHVGGwCuzG9KO8PoirCXj/m/qTmOJJQw="
+    },
+    {
+      "path": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "sum": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA="
+    }
+  ],
+  "linked_go_modules_without_notice_file": [],
+  "npm_packages_installed": 966,
+  "npm_packages_not_marked_dev": 695,
+  "npm_missing_notice_file": [
+    {
+      "name": "@material-ui/pickers",
+      "version": "3.3.11",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/@material-ui/pickers/-/pickers-3.3.11.tgz",
+      "integrity": "sha512-pDYjbjUeabapijS2FpSwK/ruJdk7IGeAshpLbKDa3PRRKRy7Nv6sXxAvUg2F+lID/NwUKgBmCYS5bzrl7Xxqzw==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "https://github.com/mui/material-ui-pickers"
+    },
+    {
+      "name": "@material-ui/types",
+      "version": "5.1.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/@material-ui/types/-/types-5.1.0.tgz",
+      "integrity": "sha512-7cqRjrY50b8QzRSYyhSpx4WRw2YuO0KKIGQEVk5J8uoz2BanawykgZGoWEqKm7pVIbzFDN0SpPcVV4IhOFkl8A==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/mui-org/material-ui.git"
+    },
+    {
+      "name": "@pnpm/config.env-replace",
+      "version": "1.1.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/@pnpm/config.env-replace/-/config.env-replace-1.1.0.tgz",
+      "integrity": "sha512-htyl8TWnKL7K/ESFa1oW2UB5lVDxuF5DpM7tBi6Hu2LNL3mWkIzNLG6N4zoCUP1lCKNxWy/3iu8mS8MvToGd6w==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/pnpm/components.git"
+    },
+    {
+      "name": "@pnpm/network.ca-file",
+      "version": "1.0.2",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/@pnpm/network.ca-file/-/network.ca-file-1.0.2.tgz",
+      "integrity": "sha512-YcPQ8a0jwYU9bTdJDpXjMi7Brhkr1mXsXrUJvjqM2mQDgkRiz8jFaQGOdaLxgjtUfQgZhKy/O3cG/YwmgKaxLA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/pnpm/components.git"
+    },
+    {
+      "name": "babel-runtime",
+      "version": "6.26.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/babel-runtime/-/babel-runtime-6.26.0.tgz",
+      "integrity": "sha512-ITKNuq2wKlW1fJg9sSW52eepoYgZBggvOAHC0u/CYu/qxQ9EVzThCgR69BnSXLHjy2f7SY5zaQ4yt7H9ZVxY2g==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "https://github.com/babel/babel/tree/master/packages/babel-runtime"
+    },
+    {
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "dev": true,
+      "license": "BSD-2-Clause",
+      "resolved": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
+      "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==",
+      "notices": [],
+      "source_git_commit": "8ceb63797813d9ac69572a671b95cf58ffdf35b6",
+      "source_repository": "git+https://github.com/estools/esrecurse.git"
+    },
+    {
+      "name": "filelist",
+      "version": "1.0.6",
+      "dev": false,
+      "license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/filelist/-/filelist-1.0.6.tgz",
+      "integrity": "sha512-5giy2PkLYY1cP39p17Ech+2xlpTRL9HLspOfEgm0L6CwBXBTgsK5ou0JtzYuepxkaQ/tvhCFIJ5uXo0OrM2DxA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/mde/filelist.git"
+    },
+    {
+      "name": "imurmurhash",
+      "version": "0.1.4",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz",
+      "integrity": "sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "https://github.com/jensyt/imurmurhash-js"
+    },
+    {
+      "name": "is-in-browser",
+      "version": "1.1.3",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/is-in-browser/-/is-in-browser-1.1.3.tgz",
+      "integrity": "sha512-FeXIBgG/CPGd/WUxuEyvgGTEfwiG9Z4EKGxjNMRqviiIIfsmgrpnHLffEDdwUHqNva1VEW91o3xBT/m8Elgl9g==",
+      "notices": [],
+      "source_git_commit": "653d0586c8d40db93262536ec60a4d2d50f3d78d",
+      "source_repository": "git+https://github.com/tuxsudo/is-in-browser.git"
+    },
+    {
+      "name": "is-mobile",
+      "version": "2.2.2",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/is-mobile/-/is-mobile-2.2.2.tgz",
+      "integrity": "sha512-wW/SXnYJkTjs++tVK5b6kVITZpAZPtUrt9SF80vvxGiF/Oywal+COk1jlRkiVq15RFNEQKQY31TkV24/1T5cVg==",
+      "notices": [],
+      "source_git_commit": "a704aa12ce876051e5e2f11ec28747ffbebebd31",
+      "source_repository": "git://github.com/juliangruber/is-mobile.git"
+    },
+    {
+      "name": "is-module",
+      "version": "1.0.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/is-module/-/is-module-1.0.0.tgz",
+      "integrity": "sha512-51ypPSPCoTEIN9dy5Oy+h4pShgJmPCygKfyRCISBI+JoWT/2oJvK8QPxmwv7b/p239jXrm9M1mlQbyKJ5A152g==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/component/is-module"
+    },
+    {
+      "name": "is-regexp",
+      "version": "1.0.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/is-regexp/-/is-regexp-1.0.0.tgz",
+      "integrity": "sha512-7zjFAPO4/gwyQAAgRRmqeEeyIICSdmCqa3tsVHMdBzaXXRiqopZL4Cyghg/XulGWrtABTpbnYYzzIRffLkP4oA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/sindresorhus/is-regexp"
+    },
+    {
+      "name": "isarray",
+      "version": "0.0.1",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/isarray/-/isarray-0.0.1.tgz",
+      "integrity": "sha512-D2S+3GLxWH+uhrNEcoh/fnmYeP8E8/zHl644d/jdA0g2uyXvy3sb0qxotE+ne0LtccHknQzWwZEzhak7oJ0COQ==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/juliangruber/isarray.git"
+    },
+    {
+      "name": "jake",
+      "version": "10.9.4",
+      "dev": false,
+      "license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/jake/-/jake-10.9.4.tgz",
+      "integrity": "sha512-wpHYzhxiVQL+IV05BLE2Xn34zW1S223hvjtqk0+gsPrwd/8JNLXJgZZM/iPFsYc1xyphF+6M6EvdE5E9MBGkDA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/jakejs/jake.git"
+    },
+    {
+      "name": "keyv",
+      "version": "4.5.4",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz",
+      "integrity": "sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/jaredwray/keyv.git"
+    },
+    {
+      "name": "language-subtag-registry",
+      "version": "0.3.23",
+      "dev": true,
+      "license": "CC0-1.0",
+      "resolved": "https://registry.npmjs.org/language-subtag-registry/-/language-subtag-registry-0.3.23.tgz",
+      "integrity": "sha512-0K65Lea881pHotoGEa5gDlMxt3pctLi2RplBb7Ezh4rRdLEOtgi7n4EwK9lamnUCkKBqaeKRVebTq6BAxSkpXQ==",
+      "notices": [],
+      "source_git_commit": "1e7d67e7f9646f47f0766a04b08522f7df59e932",
+      "source_repository": "git+https://github.com/mattcg/language-subtag-registry.git"
+    },
+    {
+      "name": "language-tags",
+      "version": "1.0.9",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/language-tags/-/language-tags-1.0.9.tgz",
+      "integrity": "sha512-MbjN408fEndfiQXbFQ1vnd+1NoLDsnQW41410oQBXiyXDMYH5z505juWa4KUE1LqxRC7DgOgZDbKLxHIwm27hA==",
+      "notices": [],
+      "source_git_commit": "ea5aa61e53ced2a18e35783ff00bb2a533f6c77d",
+      "source_repository": "git://github.com/mattcg/language-tags.git"
+    },
+    {
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz",
+      "integrity": "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==",
+      "notices": [],
+      "source_git_commit": "eec83eee67cfac84d6db30cdd65363f155673770",
+      "source_repository": "git://github.com/litejs/natural-compare-lite.git"
+    },
+    {
+      "name": "popper.js",
+      "version": "1.16.1-lts",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/popper.js/-/popper.js-1.16.1-lts.tgz",
+      "integrity": "sha512-Kjw8nKRl1m+VrSFCoVGPph93W/qrSO7ZkqPpTf7F4bk/sqcfWK019dWBUpE/fBOsOQY1dks/Bmcbfn1heM/IsA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/FezVrasta/popper.js.git"
+    },
+    {
+      "name": "ra-core",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-core/-/ra-core-3.19.12.tgz",
+      "integrity": "sha512-E0cM6OjEUtccaR+dR5mL1MLiVVYML0Yf7aPhpLEq4iue73X3+CKcLztInoBhWgeevPbFQwgAtsXhlpedeyrNNg==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "ra-data-json-server",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-data-json-server/-/ra-data-json-server-3.19.12.tgz",
+      "integrity": "sha512-SEa0ueZd9LUG6iuPnHd+MHWf7BTgLKjx3Eky16VvTsqf6ueHkMU8AZiH1pHzrdxV6ku5VL34MCYWVSIbm2iDnw==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "ra-i18n-polyglot",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-i18n-polyglot/-/ra-i18n-polyglot-3.19.12.tgz",
+      "integrity": "sha512-7VkNybY+RYVL5aDf8MdefYpRMkaELOjSXx7rrRY7PzVwmQzVe5ESoKBcH4Cob2M8a52pAlXY32dwmA3dZ91l/Q==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "ra-language-english",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-language-english/-/ra-language-english-3.19.12.tgz",
+      "integrity": "sha512-aYY0ma74eXLuflPT9iXEQtVEDZxebw1NiQZ5pPGiBCpsq+hoiDWuzerLU13OdBHbySD5FHLuk89SkyAdfMtUaQ==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "ra-test",
+      "version": "3.19.12",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-test/-/ra-test-3.19.12.tgz",
+      "integrity": "sha512-SX6oi+VPADIeQeQlGWUVj2kgEYgLbizpzYMq+oacCmnAqvHezwnQ2MXrLDRK6C56YIl+t8DyY/ipYBiRPZnHbA==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "ra-ui-materialui",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/ra-ui-materialui/-/ra-ui-materialui-3.19.12.tgz",
+      "integrity": "sha512-8Zz88r5yprmUxOw9/F0A/kjjVmFMb2n+sjpel8fuOWtS6y++JWonDsvTwo4yIuSF9mC0fht3f/hd2KEHQdmj6Q==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "react-admin",
+      "version": "3.19.12",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/react-admin/-/react-admin-3.19.12.tgz",
+      "integrity": "sha512-LanWS3Yjie7n5GZI8v7oP73DSvQyCeZD0dpkC65IC0+UOhkInxa1zedJc8CyD3+ZwlgVC+CGqi6jQ1fo73Cdqw==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git+https://github.com/marmelab/react-admin.git"
+    },
+    {
+      "name": "regenerator-runtime",
+      "version": "0.11.1",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/regenerator-runtime/-/regenerator-runtime-0.11.1.tgz",
+      "integrity": "sha512-MguG95oij0fC3QV3URf4V2SDYGJhJnJGqvIIgdECeODCT98wSWDAJ94SSuVpYQUoTcGUIL6L4yNB7j1DFFHSBg==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "https://github.com/facebook/regenerator/tree/master/packages/regenerator-runtime"
+    },
+    {
+      "name": "rifm",
+      "version": "0.7.0",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/rifm/-/rifm-0.7.0.tgz",
+      "integrity": "sha512-DSOJTWHD67860I5ojetXdEQRIBvF6YcpNe53j0vn1vp9EUb9N80EiZTxgP+FkDKorWC8PZw052kTF4C1GOivCQ==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "https://github.com/istarkov/rifm.git"
+    },
+    {
+      "name": "spdx-exceptions",
+      "version": "2.5.0",
+      "dev": false,
+      "license": "CC-BY-3.0",
+      "resolved": "https://registry.npmjs.org/spdx-exceptions/-/spdx-exceptions-2.5.0.tgz",
+      "integrity": "sha512-PiU42r+xO4UbUS1buo3LPJkjlO7430Xn5SVAhdpzzsPHsjbYVflnnFdATgabnLude+Cqu25p6N+g2lw/PFsa4w==",
+      "notices": [],
+      "source_git_commit": "3aa64bec339abc6a3eca00c3436aaa7e154b8799",
+      "source_repository": "git+https://github.com/kemitchell/spdx-exceptions.json.git"
+    },
+    {
+      "name": "spdx-license-ids",
+      "version": "3.0.23",
+      "dev": false,
+      "license": "CC0-1.0",
+      "resolved": "https://registry.npmjs.org/spdx-license-ids/-/spdx-license-ids-3.0.23.tgz",
+      "integrity": "sha512-CWLcCCH7VLu13TgOH+r8p1O/Znwhqv/dbb6lqWy67G+pT1kHmeD/+V36AVb/vq8QMIQwVShJ6Ssl5FPh0fuSdw==",
+      "notices": [],
+      "source_git_commit": "a2a975daf48bbc2afdc8e7c304405b44c656fd53",
+      "source_repository": "git+https://github.com/jslicense/spdx-license-ids.git"
+    },
+    {
+      "name": "stackback",
+      "version": "0.0.2",
+      "dev": true,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz",
+      "integrity": "sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF32d5R1+VXdXveM0IBMJt8zfaxX1P3QhVwrYe+576+jkANtSS2mBbw==",
+      "notices": [],
+      "source_git_commit": null,
+      "source_repository": "git://github.com/shtylman/node-stackback.git"
+    },
+    {
+      "name": "estree-walker",
+      "version": "1.0.1",
+      "dev": false,
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/estree-walker/-/estree-walker-1.0.1.tgz",
+      "integrity": "sha512-1fMXF3YP4pZZVozF8j/ZLfvnR8NSIljt56UhbZ5PeeDmmGHpgpdwQt7ITlGvYaQukCvuBRMLEiKiYC+oeIg4cg==",
+      "notices": [],
+      "source_git_commit": "b52908c0fd79c45a9e7796e4c669acfa33dfd875",
+      "source_repository": "git+https://github.com/Rich-Harris/estree-walker.git"
+    }
+  ],
+  "npm_runtime_caveat": "Lockfile dev flags are not a list of modules actually shipped in the minified UI. Some notices may exist in source headers, README files or bundled JavaScript; absence of a LICENSE file alone does not establish infringement.",
+  "candidate_license_directory_files": [
+    "APPLE-MUSIC-LICENSE",
+    "LICENSE",
+    "PROVENANCE.json",
+    "README.md"
+  ],
+  "compiler_comment": "\nDump delle stringhe della sezione \".comment\":\n  [     0]  GCC: (Debian 14.2.0-19) 14.2.0\n\n",
+  "source_cache_evidence": [
+    {
+      "module": "github.com/Masterminds/squirrel",
+      "version": "v1.5.4",
+      "sum": "h1:uUcX/aBc8O7Fg9kaISIUsHXdKuqehiXAMQTYX8afzqM=",
+      "zip_sha256": "80037554049a4750a1219114eb843363c74887b3c3b2fd6700d0ae07d35674b4"
+    },
+    {
+      "module": "github.com/andybalholm/cascadia",
+      "version": "v1.3.5",
+      "sum": "h1:RLjq12WJy58dN6eCIQrz0bAGZkztHWsEPFxP53Y7Ms8=",
+      "zip_sha256": "548b75fddd7d1f4910a689518a7a49f7d21330d0d752e7257959cb16dea3e5ab"
+    },
+    {
+      "module": "github.com/bmatcuk/doublestar/v4",
+      "version": "v4.10.7",
+      "sum": "h1:zcFCzVP2tosKRCXLXISX2dQ9YWXAvB3u7bhc1CDLc64=",
+      "zip_sha256": "5c60d29fe70cf818de936e47d383e3efd507631c3992bf8840e63e4c15b7776c"
+    },
+    {
+      "module": "github.com/deluan/rest",
+      "version": "v1.0.1",
+      "sum": "h1:Enuzzfd88C1/lG6Jqr2NgRreJoClaFuWcOuspeKWHZ8=",
+      "zip_sha256": "2ee7a4a82f2d9f6c9b516c6b7ccd8009c06c2807dc231819511e6c1c890c6620"
+    },
+    {
+      "module": "github.com/deluan/sanitize",
+      "version": "v0.0.0-20241120162836-fdfd8fdfaa55",
+      "sum": "h1:wSCnggTs2f2ji6nFwQmfwgINcmSMj0xF0oHnoyRSPe4=",
+      "zip_sha256": "f6151804dc65f10b9f11197f5e0db722312dbf7dc44232985538439f5d32efcb"
+    },
+    {
+      "module": "github.com/dexterlb/mpvipc",
+      "version": "v0.0.0-20260722094525-0cf47d745b36",
+      "sum": "h1:KtPfdSST6e0vJbMzMmVqPa5mO1u8vMBlybRCW2ieXpA=",
+      "zip_sha256": "e51ccef26459ea269e64aabe9355087b4e50c1e612e3e88db633dc9aa5f462ad"
+    },
+    {
+      "module": "github.com/djherbis/atime",
+      "version": "v1.1.0",
+      "sum": "h1:rgwVbP/5by8BvvjBNrbh64Qz33idKT3pSnMSJsxhi0g=",
+      "zip_sha256": "195cebcceb6d76328f5e5d373154b5c46a6a9bf6b27a88f9c0158276a07c7c41"
+    },
+    {
+      "module": "github.com/djherbis/fscache",
+      "version": "v0.10.2-0.20260829235704-6d85d5878c22",
+      "sum": "h1:GNKxzBirvK9arfVRGVebhFYBp3tnOZG3nlIog6N5/6I=",
+      "zip_sha256": "e884bc0d3d2dec747448299f8d5743e5fedb3ddd5ae7ad131d51af05bed35c85"
+    },
+    {
+      "module": "github.com/djherbis/stream",
+      "version": "v1.5.2",
+      "sum": "h1:6bKPjb0H6E7HDQM7OcYoRbJHM0bk22ttLA/tlBYnXMQ=",
+      "zip_sha256": "95c8a4f5dd163284981446eeb2e46be7c4b46a7452433cfbee9e5f58b56c3db8"
+    },
+    {
+      "module": "github.com/djherbis/times",
+      "version": "v1.6.0",
+      "sum": "h1:w2ctJ92J8fBvWPxugmXIv7Nz7Q3iDMKNx9v5ocVH20c=",
+      "zip_sha256": "21d69060967bc03ea3c39ff8c0b1a95511e96eccd3749a2daef1a02af1bc0a85"
+    },
+    {
+      "module": "github.com/dustin/go-humanize",
+      "version": "v1.1.0",
+      "sum": "h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=",
+      "zip_sha256": "b87af6613bff30e9b4f7e7b8e740eabcd921dee3bf0bda563af2278e1be9aaed"
+    },
+    {
+      "module": "github.com/extism/go-sdk",
+      "version": "v1.7.1",
+      "sum": "h1:lWJos6uY+tRFdlIHR+SJjwFDApY7OypS/2nMhiVQ9Sw=",
+      "zip_sha256": "3a68a81879ded092ae4ca133cec8b050554a63215f43785888a38cfb22a0f6e9"
+    },
+    {
+      "module": "github.com/fatih/structs",
+      "version": "v1.1.0",
+      "sum": "h1:Q7juDM0QtcnhCpeyLGQKyg4TOIghuNXrkL32pHAUMxo=",
+      "zip_sha256": "a361ecc95ad12000c66ee143d26b2aa0a4e5de3b045fd5d18a52564622a59148"
+    },
+    {
+      "module": "github.com/gen2brain/webp",
+      "version": "v0.6.4",
+      "sum": "h1:SUDdmxADOAiPQ+5ylNmuHhuYf2dOi0KgKZHL5vpVCNU=",
+      "zip_sha256": "929b17ef31769e5bc121ac420de1f07f727fead920edd1c09d093852b0f3e6c3"
+    },
+    {
+      "module": "github.com/getkin/kin-openapi",
+      "version": "v0.153.0",
+      "sum": "h1:Qo4qWW+Pj8o90LUTE6MDyG5TJAtWnfvrcWOBcWg7eBw=",
+      "zip_sha256": "72a8c821526852593d633a209d4f9d0c9ff90a29a3460232ce4ef46d1fcc823f"
+    },
+    {
+      "module": "github.com/go-chi/chi/v5",
+      "version": "v5.5.0",
+      "sum": "h1:xdKQ1dJmVJsmgahrXSKhUx8NyVPzpwdlyrrQFpMPJgg=",
+      "zip_sha256": "39f8416f36d5b177b0ce5d48cf21b3f460df9260feafab1fb8c1410fde0901dc"
+    },
+    {
+      "module": "github.com/go-chi/cors",
+      "version": "v1.2.2",
+      "sum": "h1:Jmey33TE+b+rB7fT8MUy1u0I4L+NARQlK6LhzKPSyQE=",
+      "zip_sha256": "622973f63c4651978ddb222e764ad4702ab414df750524a5cffe40e43d9debcf"
+    },
+    {
+      "module": "github.com/go-chi/httprate",
+      "version": "v0.16.1",
+      "sum": "h1:q2M8FmDsI4oEr1oRX43N+VeA0Ujd1tb/EasrSzXy87o=",
+      "zip_sha256": "ccc340e2534f8782cbaafe0ed91d524e6033402bca49440747242653be8f3b55"
+    },
+    {
+      "module": "github.com/go-chi/jwtauth/v5",
+      "version": "v5.4.0",
+      "sum": "h1:Ieh0xMJsFvqylqJ02/mQHKzbbKO9DYNBh4DPKCwTwYI=",
+      "zip_sha256": "d1a8b991cc7cecf94934b983123c9db84735ad352ce56dcd817ba9c429601ccb"
+    },
+    {
+      "module": "github.com/go-viper/encoding/ini",
+      "version": "v0.1.1",
+      "sum": "h1:MVWY7B2XNw7lnOqHutGRc97bF3rP7omOdgjdMPAJgbs=",
+      "zip_sha256": "e5fa5fd974411afde58aa0d3ce25b97a1b9d847ca76f72cb0538a0cee3b743e7"
+    },
+    {
+      "module": "github.com/go-viper/mapstructure/v2",
+      "version": "v2.5.0",
+      "sum": "h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro=",
+      "zip_sha256": "326f8e00f648af4ae8e6e18c606325e4206a92d6ed42f486dc2f4da8e1897547"
+    },
+    {
+      "module": "github.com/gohugoio/hashstructure",
+      "version": "v1.1.0",
+      "sum": "h1:38yUfZBca6qXSbUpteLhjDGLNskclHaguFBYpjaRjf4=",
+      "zip_sha256": "ad6a7986a558ae767a5cf91b78b7aa61f00b6129145d1f4bd6b31e6c1ce7dd9e"
+    },
+    {
+      "module": "github.com/google/go-pipeline",
+      "version": "v0.0.0-20230411140531-6cbedfc1d3fc",
+      "sum": "h1:hd+uUVsB1vdxohPneMrhGH2YfQuH5hRIK9u4/XCeUtw=",
+      "zip_sha256": "05647c5c39ad29054c5b958bdb0f2598bbbf0a8074bece495ab388917d2e3fd9"
+    },
+    {
+      "module": "github.com/google/uuid",
+      "version": "v1.6.0",
+      "sum": "h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=",
+      "zip_sha256": "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+    },
+    {
+      "module": "github.com/google/wire",
+      "version": "v0.7.0",
+      "sum": "h1:JxUKI6+CVBgCO2WToKy/nQk0sS+amI9z9EjVmdaocj4=",
+      "zip_sha256": "52caf8484835c9b71dba76963606ea4b801b6837422c3080f45a9e5f69b0f25d"
+    },
+    {
+      "module": "github.com/gorilla/websocket",
+      "version": "v1.5.3",
+      "sum": "h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aNNg=",
+      "zip_sha256": "dbbd31dd0f08548c5dc43e4c2f12bbba66abff5252b224b1cd06afbb72783a76"
+    },
+    {
+      "module": "github.com/hashicorp/go-multierror",
+      "version": "v1.1.1",
+      "sum": "h1:H5DkEtf6CXdFp0N0Em5UCwQpXMWke8IA0+lD48awMYo=",
+      "zip_sha256": "972cd841ee51fdeac69c5a301e57f8ea27aebf15fddd7f621d5c240f28c3000c"
+    },
+    {
+      "module": "github.com/jellydator/ttlcache/v3",
+      "version": "v3.4.1",
+      "sum": "h1:bOdXmXiycyK6E6Qjyuj5vl+/vU3SCOoDs8a86NbHjAQ=",
+      "zip_sha256": "486223b9991aa002512e87b68f2db74fad86aff9002bf2ee04b19f19446ce31b"
+    },
+    {
+      "module": "github.com/kardianos/service",
+      "version": "v1.3.0",
+      "sum": "h1:/LGy+xPP2TM+GLTiCZ2di7cy0Jd/qrawlTUfqKYFdTI=",
+      "zip_sha256": "8c29fb2bcae8033d2ce2dad56c4fbe154f9b2a446de582295c2c9c25a06ed30a"
+    },
+    {
+      "module": "github.com/kr/pretty",
+      "version": "v0.3.1",
+      "sum": "h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=",
+      "zip_sha256": "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+    },
+    {
+      "module": "github.com/lestrrat-go/jwx/v3",
+      "version": "v3.4.0",
+      "sum": "h1:2YSO4sfAj+M90XUuEJZsMibRNpoh1KXP1iL+C/tFebg=",
+      "zip_sha256": "ca3227fdf4c5610177d690a248d10ad5dd2d1ce1cc06d39200a166a2ecb9c4dd"
+    },
+    {
+      "module": "github.com/mattn/go-sqlite3",
+      "version": "v1.14.53",
+      "sum": "h1:mnTM0owzUMrKuLo+0w51NUiB0ir2Fo7kFXlPt/l3BGs=",
+      "zip_sha256": "a1a2f76a2109acba21d65ecb44c1de0f98257fe506737a7acf6959304dd8782c"
+    },
+    {
+      "module": "github.com/microcosm-cc/bluemonday",
+      "version": "v1.0.27",
+      "sum": "h1:MpEUotklkwCSLeH+Qdx1VJgNqLlpY2KXwXFM08ygZfk=",
+      "zip_sha256": "dbbc62b06600331e29a4d453b8b3e95b1ba48e50baddfd981a3825f8d0043011"
+    },
+    {
+      "module": "github.com/mileusna/useragent",
+      "version": "v1.3.5",
+      "sum": "h1:SJM5NzBmh/hO+4LGeATKpaEX9+b4vcGg2qXGLiNGDws=",
+      "zip_sha256": "d5ac34bba6cd12bec1e86139807f387a1324424d2d958e56d506d8ec1eccc188"
+    },
+    {
+      "module": "github.com/oapi-codegen/runtime",
+      "version": "v1.9.1",
+      "sum": "h1:77xKS3fIvTBRSCivMyY79002dqH1SMCunGjm/vB9eXY=",
+      "zip_sha256": "7825106693e4bd236552b24dd60a7aa191ff2326628ff9b0187df9ad02961333"
+    },
+    {
+      "module": "github.com/onsi/ginkgo/v2",
+      "version": "v2.34.0",
+      "sum": "h1:aN3Us823mHHTSWMIi8WIQTdYuSPhl2lWY46E/w3SiAk=",
+      "zip_sha256": "3f8c700f2f558248227922514012205bc07d155f9f9b7908d7413f6c567a2af0"
+    },
+    {
+      "module": "github.com/onsi/gomega",
+      "version": "v1.44.0",
+      "sum": "h1:eAiGl3Pw5jz5GQdDff0BcxYpAX1JxW8xD7mFUuwNfZQ=",
+      "zip_sha256": "c300c8eab2a720392fa54399d4c484fcee12ab40ac3039cca8f9b85852650f16"
+    },
+    {
+      "module": "github.com/pelletier/go-toml/v2",
+      "version": "v2.4.3",
+      "sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+      "zip_sha256": "bc0de16d4942df8503be13bde0447e0b7ce1694f3bb1b840f485ce839f8974cf"
+    },
+    {
+      "module": "github.com/pmezard/go-difflib",
+      "version": "v1.0.0",
+      "sum": "h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=",
+      "zip_sha256": "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+    },
+    {
+      "module": "github.com/pocketbase/dbx",
+      "version": "v1.12.0",
+      "sum": "h1:/oLErM+A0b4xI0PWTGPqSDVjzix48PqI/bng2l0PzoA=",
+      "zip_sha256": "7acaaeb500ad83d0697aa7e2d65e7cf2aa1c9704ec4c7cfb8578ed0ac9ba9445"
+    },
+    {
+      "module": "github.com/pressly/goose/v3",
+      "version": "v3.30.2",
+      "sum": "h1:BybLz+oUOSFZcyEa5J8Mn8CCafx9/9pG7ga9bAHCgM4=",
+      "zip_sha256": "be2ff69b83031a44d841cf2765a2fdf4b4e21ee3988710dd6c2d1843f857bb93"
+    },
+    {
+      "module": "github.com/prometheus/client_golang",
+      "version": "v1.25.0",
+      "sum": "h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=",
+      "zip_sha256": "677986b15218e6e5f740fd0801a6024726e71bf909ca1a504417eae281df4519"
+    },
+    {
+      "module": "github.com/rjeczalik/notify",
+      "version": "v0.9.3",
+      "sum": "h1:6rJAzHTGKXGj76sbRgDiDcYj/HniypXmSJo1SWakZeY=",
+      "zip_sha256": "1e4deb1a7723ed8cff074f6d10299f35f07caf6a90f99ed34f33d0a9cfb1b07a"
+    },
+    {
+      "module": "github.com/robfig/cron/v3",
+      "version": "v3.0.1",
+      "sum": "h1:WdRxkvbJztn8LMz/QEvLN5sBU+xKpSqwwUO1Pjr4qDs=",
+      "zip_sha256": "ebe6454642220832a451b8cc50eae5f9150fd8d36b90b242a5de27676be86c70"
+    },
+    {
+      "module": "github.com/sabhiram/go-gitignore",
+      "version": "v0.0.0-20210923224102-525f6e181f06",
+      "sum": "h1:OkMGxebDjyw0ULyrTYWeN0UNCCkmCWfjPnIA2W6oviI=",
+      "zip_sha256": "18379d4fa60ed3050b651e51ecb48a21aba3bf951c81d359aadbc1d7601ffef5"
+    },
+    {
+      "module": "github.com/santhosh-tekuri/jsonschema/v6",
+      "version": "v6.0.3",
+      "sum": "h1:1EYB5IzjZawrrnELUi78f9fPu57HuXjmddZPjrls/28=",
+      "zip_sha256": "79282583888de6fd146e513f01e09bd3b228976942d2114688e97608279b1ebe"
+    },
+    {
+      "module": "github.com/sirupsen/logrus",
+      "version": "v1.10.2",
+      "sum": "h1:G2SED73/qrAu6YwbdxOD6peLkCBI3z7L+ykJFTXJBBo=",
+      "zip_sha256": "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
+    },
+    {
+      "module": "github.com/spf13/cobra",
+      "version": "v1.10.2",
+      "sum": "h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=",
+      "zip_sha256": "a00aae6fcd631e0fde52c98604452ff70e1b73c3b8a560d68db15aff5e26872d"
+    },
+    {
+      "module": "github.com/spf13/viper",
+      "version": "v1.21.0",
+      "sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+      "zip_sha256": "4096e4ccdbb74027c49f0dfede6d67193053b0d1c1ecce57543cf3dacc7b249e"
+    },
+    {
+      "module": "github.com/stretchr/testify",
+      "version": "v1.12.1",
+      "sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+      "zip_sha256": "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+    },
+    {
+      "module": "github.com/tetratelabs/wazero",
+      "version": "v1.12.0",
+      "sum": "h1:DuWcpNu/FzgEXgGBDp8J1Spc+CWOvvtvVyjKlaZopYU=",
+      "zip_sha256": "dcee360162e809d1273c685d20f6faf6df7ae0d925a73bf8f1af1a4756bfe587"
+    },
+    {
+      "module": "github.com/unrolled/secure",
+      "version": "v1.18.0",
+      "sum": "h1:NfL/H0WI3KLnW9fp6OuTSQ7hHArfnRri/9hddUT9Acs=",
+      "zip_sha256": "d7d2397bb0f8d2a9d9fac1a969a2cc07ae65af5f65f9887be85ed636d1a534c6"
+    },
+    {
+      "module": "github.com/xrash/smetrics",
+      "version": "v0.0.0-20261013231157-39c47d93efba",
+      "sum": "h1:tXo8fNGjrZLpWGM8lqTozHJj36oppn3p0En+ZiE6Jwo=",
+      "zip_sha256": "a02f59ba193d72a7ba00839ff3479129375d9a917f3e1e4fcac338c44d17de40"
+    },
+    {
+      "module": "github.com/zeebo/xxh3",
+      "version": "v1.1.0",
+      "sum": "h1:s7DLGDK45Dyfg7++yxI0khrfwq9661w9EN78eP/UZVs=",
+      "zip_sha256": "0cd36657902317f81f3d31b217ebaca6f98dfb665f1af611d1db0904a689bcd1"
+    },
+    {
+      "module": "github.com/deluan/go-taglib",
+      "version": "v0.0.0-20260913142955-d55e0c9353cb",
+      "sum": "h1:CGVY6RtDsqaleUFogGP03m3a/9OKi3ZMDr5nhm51Emk=",
+      "zip_sha256": "b1c63603917cb489d2453e800dbc9eca95f162fcbcffb3f81307765eb8eff3c3"
+    },
+    {
+      "module": "go.uber.org/goleak",
+      "version": "v1.3.0",
+      "sum": "h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=",
+      "zip_sha256": "70edef0ce7d830d992f024e527fd3452069b884f94a27787a718bd68dd620702"
+    },
+    {
+      "module": "golang.org/x/image",
+      "version": "v0.48.0",
+      "sum": "h1:1AvuPcuoOTJpA7s4VZ5umrb90T3So0rkB/bSGmxkxik=",
+      "zip_sha256": "49489602fe3caf8a606a62422037b70daabaf579a0606359d838c545e3d8121f"
+    },
+    {
+      "module": "golang.org/x/net",
+      "version": "v0.63.0",
+      "sum": "h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0=",
+      "zip_sha256": "e155ed7fbcd5c8b799daca68c0a7bdf31eb793bda052eda207d1faf25863fffc"
+    },
+    {
+      "module": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "sum": "h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=",
+      "zip_sha256": "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0"
+    },
+    {
+      "module": "golang.org/x/sys",
+      "version": "v0.50.0",
+      "sum": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=",
+      "zip_sha256": "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+    },
+    {
+      "module": "golang.org/x/term",
+      "version": "v0.48.0",
+      "sum": "h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=",
+      "zip_sha256": "3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7"
+    },
+    {
+      "module": "golang.org/x/text",
+      "version": "v0.44.0",
+      "sum": "h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=",
+      "zip_sha256": "e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202"
+    },
+    {
+      "module": "golang.org/x/time",
+      "version": "v0.16.0",
+      "sum": "h1:vMb6ptszcQMkcwiRTAuNNU50gom6++Q/6gY2hDM6VDE=",
+      "zip_sha256": "ac27777be8088859ba3b1bea3648064dc95ff8bac3023b1b059d1ab126dc729e"
+    },
+    {
+      "module": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "sum": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=",
+      "zip_sha256": "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"
+    },
+    {
+      "module": "dario.cat/mergo",
+      "version": "v1.0.2",
+      "sum": "h1:85+piFYR1tMbRrLcDwR18y4UKJ3aH1Tbzi24VRW1TK8=",
+      "zip_sha256": "67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640"
+    },
+    {
+      "module": "github.com/Masterminds/semver/v3",
+      "version": "v3.5.0",
+      "sum": "h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=",
+      "zip_sha256": "2cda916821eedb0e1d7ac45d80b6cb78320b035f0f77272ff18d082b7cd90713"
+    },
+    {
+      "module": "github.com/apapsch/go-jsonmerge/v2",
+      "version": "v2.0.0",
+      "sum": "h1:axGnT1gRIfimI7gJifB699GoE/oq+F2MU7Dml6nw9rQ=",
+      "zip_sha256": "b5fbdf29dc23b3ce98f5215b125ccd324b7673f0e940bc122080fcf2c77bbaf7"
+    },
+    {
+      "module": "github.com/atombender/go-jsonschema",
+      "version": "v0.20.0",
+      "sum": "h1:AHg0LeI0HcjQ686ALwUNqVJjNRcSXpIR6U+wC2J0aFY=",
+      "zip_sha256": "3d64730505950df6d92588f1dd4203a54da9f9b86f9c866781152aa0f6743671"
+    },
+    {
+      "module": "github.com/aymerick/douceur",
+      "version": "v0.2.0",
+      "sum": "h1:Mv+mAeH1Q+n9Fr+oyamOlAkUNPWPlA8PPGR0QAaYuPk=",
+      "zip_sha256": "dcbf69760cc1a8b32384495438e1086e4c3d669b2ebc0debd92e1865ffd6be60"
+    },
+    {
+      "module": "github.com/beorn7/perks",
+      "version": "v1.0.1",
+      "sum": "h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=",
+      "zip_sha256": "25bd9e2d94aca770e6dbc1f53725f84f6af4432f631d35dd2c46f96ef0512f1a"
+    },
+    {
+      "module": "github.com/cespare/reflex",
+      "version": "v0.3.2",
+      "sum": "h1:SBN/trM94Ifs/ozz77cR3KxKm4dNE22zfG+0+54y5bQ=",
+      "zip_sha256": "0ee478d891d376c0382ed90e8bf8847475082176a2793270bd7f4a3f30b8288d"
+    },
+    {
+      "module": "github.com/cespare/xxhash/v2",
+      "version": "v2.3.0",
+      "sum": "h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=",
+      "zip_sha256": "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+    },
+    {
+      "module": "github.com/creack/pty",
+      "version": "v1.1.24",
+      "sum": "h1:bJrF4RRfyJnbTJqzRLHzcGaZK1NeM5kTC9jGgovnR1s=",
+      "zip_sha256": "754e25253e76a5583b80d57d3add3afe68fc4d9f2a490968a9d1eda8c8fd8815"
+    },
+    {
+      "module": "github.com/decred/dcrd/dcrec/secp256k1/v4",
+      "version": "v4.4.1",
+      "sum": "h1:5RVFMOWjMyRy8cARdy79nAmgYw3hK/4HUq48LQ6Wwqo=",
+      "zip_sha256": "00ff35756d77aff4be22487a4b35819ff235371745b30475264ea8dcb04c37ca"
+    },
+    {
+      "module": "github.com/dylibso/observe-sdk/go",
+      "version": "v0.0.0-20240828172851-9145d8ad07e1",
+      "sum": "h1:idfl8M8rPW93NehFw5H1qqH8yG158t5POr+LX9avbJY=",
+      "zip_sha256": "2327708cc92e7454311925674c12436273bac61b2f4acfecb61d9fd640d94667"
+    },
+    {
+      "module": "github.com/ebitengine/purego",
+      "version": "v0.11.1",
+      "sum": "h1:2zpWRSQNVKN4eKsKO9eM1ILDgWfYMY9GwqRmK6XeQ/0=",
+      "zip_sha256": "f314003767757fd3c150029496aedbae2592b2d85b0e76db0f907f77f0170f26"
+    },
+    {
+      "module": "github.com/fsnotify/fsnotify",
+      "version": "v1.10.1",
+      "sum": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=",
+      "zip_sha256": "b2c6a334e0d518da2e046066bdd9da34cb26bad6df9f17701802d3de522ab016"
+    },
+    {
+      "module": "github.com/go-logr/logr",
+      "version": "v1.4.4",
+      "sum": "h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8=",
+      "zip_sha256": "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+    },
+    {
+      "module": "github.com/go-openapi/jsonpointer",
+      "version": "v0.22.5",
+      "sum": "h1:8on/0Yp4uTb9f4XvTrM2+1CPrV05QPZXu+rvu2o9jcA=",
+      "zip_sha256": "c77c1b57229c8d8cdd8d17a7137dbb44e10ec8aa1e24691bb380485b759a4e37"
+    },
+    {
+      "module": "github.com/go-openapi/swag/jsonname",
+      "version": "v0.25.5",
+      "sum": "h1:8p150i44rv/Drip4vWI3kGi9+4W9TdI3US3uUYSFhSo=",
+      "zip_sha256": "fff4d3d3875709813d6fcd5657133de4331eb136a0aedd51a099f7f76605ae08"
+    },
+    {
+      "module": "github.com/go-task/slim-sprig/v3",
+      "version": "v3.0.0",
+      "sum": "h1:sUs3vkvUymDpBKi3qH1YSqBQk9+9D/8M2mN1vB6EwHI=",
+      "zip_sha256": "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7"
+    },
+    {
+      "module": "github.com/gobwas/glob",
+      "version": "v1.0.0",
+      "sum": "h1:p+FKbLEIsK1yZ39/OINwFvqNb5oyPY4H8xcy6uYu8dg=",
+      "zip_sha256": "24cd47db97aad30b3ad25f82a157e42077d4046c750ad6f881c1fca4259c38f0"
+    },
+    {
+      "module": "github.com/goccy/go-json",
+      "version": "v0.11.2",
+      "sum": "h1:jdZv93Tt4ioR8yW1CoNsvSxrcZlCXAUU1aZXN7gpXUA=",
+      "zip_sha256": "74950d7475e8a68137688472f468bf7756cbd0a171f47a4ce4dba88fe57e60e2"
+    },
+    {
+      "module": "github.com/goccy/go-yaml",
+      "version": "v1.19.2",
+      "sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+      "zip_sha256": "9ea8b466385c1ecf61fa55b68e409ea048b3d7fb1178eba66c1e24a7a30dfffb"
+    },
+    {
+      "module": "github.com/google/go-cmp",
+      "version": "v0.7.0",
+      "sum": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=",
+      "zip_sha256": "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+    },
+    {
+      "module": "github.com/google/pprof",
+      "version": "v0.0.0-20260906184651-6331bc6350fe",
+      "sum": "h1:QAinXoAFJdGQYztXn3VpFey7KCwpedbZ/EkzbplQ0cY=",
+      "zip_sha256": "91ee42d2238793cf109f0b16b16ebf8b86672c9ed9951c3296661e4e6890fa8f"
+    },
+    {
+      "module": "github.com/google/subcommands",
+      "version": "v1.2.0",
+      "sum": "h1:vWQspBTo2nEqTUFita5/KeEWlUL8kQObDFbub/EN9oE=",
+      "zip_sha256": "e9f735d6ddb726a3ca124d8996041880726e55def6909b19e142c07829991179"
+    },
+    {
+      "module": "github.com/gorilla/css",
+      "version": "v1.0.1",
+      "sum": "h1:ntNaBIghp6JmvWnxbZKANoLyuXTPZ4cAMlo6RyhlbO8=",
+      "zip_sha256": "870531962ce9787f8dfa2d7a5476be66e08a133c6c75155b20c551e7ac5bc25c"
+    },
+    {
+      "module": "github.com/gorilla/mux",
+      "version": "v1.8.0",
+      "sum": "h1:i40aqfkR1h2SlN9hojwV5ZA91wcXFOvkdNIeFDP5koI=",
+      "zip_sha256": "7641911e00af9c91f089868333067c9cb9a58702d2c9ea821ee374940091c385"
+    },
+    {
+      "module": "github.com/hashicorp/errwrap",
+      "version": "v1.1.0",
+      "sum": "h1:OxrOeh75EUXMY8TBjag2fzXGZ40LB6IKw45YeGUDY2I=",
+      "zip_sha256": "209ae99bc039443e28e4d6bb66517d1756d9468b7578d31f1b63a28103d8e18c"
+    },
+    {
+      "module": "github.com/ianlancetaylor/demangle",
+      "version": "v0.0.0-20260724033716-83e58baca724",
+      "sum": "h1:QixF8Mcbe87ET7pK/fPbBJ9GXFddmEY8yYMepzMzo30=",
+      "zip_sha256": "fabdd52cd74a737632600aea516f473f4dd233bc8a6e7ac83ba6035999bf8d1a"
+    },
+    {
+      "module": "github.com/inconshreveable/mousetrap",
+      "version": "v1.1.0",
+      "sum": "h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=",
+      "zip_sha256": "526674de624d7db108cfe7653ef110ccdfd97bc85026254224815567928ed243"
+    },
+    {
+      "module": "github.com/kballard/go-shellquote",
+      "version": "v0.0.0-20180428030007-95032a82bc51",
+      "sum": "h1:Z9n2FFNUXsshfwJMBgNA0RU6/i7WVaAegv3PtuIHPMs=",
+      "zip_sha256": "ae4cb7b097dc4eb0c248dff00ed3bbf0f36984c4162ad1d615266084e58bd6cc"
+    },
+    {
+      "module": "github.com/klauspost/cpuid/v2",
+      "version": "v2.4.0",
+      "sum": "h1:S6Hrbc7+ywsr0r+RLapfGBHfyefhCTwEh3A0tV913Dw=",
+      "zip_sha256": "4e0c1281558514efccc2cc3ab78d430426486fe9101d6dcc9a1b090e05c26c69"
+    },
+    {
+      "module": "github.com/kr/text",
+      "version": "v0.2.0",
+      "sum": "h1:5Nx0Ya0ZqY2ygV366QzturHI13Jq95ApcVaJBhpS+AY=",
+      "zip_sha256": "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+    },
+    {
+      "module": "github.com/lann/builder",
+      "version": "v0.0.0-20180802200727-47ae307949d0",
+      "sum": "h1:SOEGU9fKiNWd/HOJuq6+3iTQz8KNCLtVX6idSoTLdUw=",
+      "zip_sha256": "1fe7a88079ff2bbe90fb4724fb5c353ecb6af4cd7e011440354c804f678895ee"
+    },
+    {
+      "module": "github.com/lann/ps",
+      "version": "v0.0.0-20150810152359-62de8c46ede0",
+      "sum": "h1:P6pPBnrTSX3DEVR4fDembhRWSsG5rVo6hYhAB/ADZrk=",
+      "zip_sha256": "76756d46634f44edd3facdb01e7271ddf23a1b51a8423de55d3a2bf685ff032a"
+    },
+    {
+      "module": "github.com/lestrrat-go/blackmagic",
+      "version": "v1.0.4",
+      "sum": "h1:IwQibdnf8l2KoO+qC3uT4OaTWsW7tuRQXy9TRN9QanA=",
+      "zip_sha256": "4775ca8eab443a882cc1772c25716810a889d478746c6a405f559750de42dce6"
+    },
+    {
+      "module": "github.com/lestrrat-go/dsig",
+      "version": "v1.4.0",
+      "sum": "h1:g7LUjK8cT74A5DzBXJI5HzsJuLhoYN0Wzj4nuOMIrH8=",
+      "zip_sha256": "5ffb0bd56d8ee6a472cf7ff21472b792a3679c8c76934c58661ef05ca2ec692a"
+    },
+    {
+      "module": "github.com/lestrrat-go/dsig-secp256k1",
+      "version": "v1.0.0",
+      "sum": "h1:JpDe4Aybfl0soBvoVwjqDbp+9S1Y2OM7gcrVVMFPOzY=",
+      "zip_sha256": "1d1dbde8d45f731b491fe1de12eeb18ceea0b3bb32592c29f2f545f81cdcf364"
+    },
+    {
+      "module": "github.com/lestrrat-go/httpcc",
+      "version": "v1.0.1",
+      "sum": "h1:ydWCStUeJLkpYyjLDHihupbn2tYmZ7m22BGkcvZZrIE=",
+      "zip_sha256": "d75132f805ea5cf6275d9af02a5ff3c116ad92ac7fc28e2a22b8fd2e029a3f4c"
+    },
+    {
+      "module": "github.com/lestrrat-go/httprc/v3",
+      "version": "v3.0.6",
+      "sum": "h1:4FpLQ18KK/ypPbVU3NLWJNRvH3kcYiqKqWfKGqNWxxI=",
+      "zip_sha256": "e9c724825002e7c25c54fbd1d7379d653dff4a7425cf0bf08814d864795ec664"
+    },
+    {
+      "module": "github.com/lestrrat-go/option/v2",
+      "version": "v2.0.0",
+      "sum": "h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLOcID3Ss=",
+      "zip_sha256": "3456bd01638c67da62570123f3d12f5996d0a01ed521959c2fc85aa83d3ee94a"
+    },
+    {
+      "module": "github.com/maruel/natural",
+      "version": "v1.3.0",
+      "sum": "h1:VsmCsBmEyrR46RomtgHs5hbKADGRVtliHTyCOLFBpsg=",
+      "zip_sha256": "2abea434a97d45807d30b11dcd39cf8daedde137aed4181f83abc33b52454c48"
+    },
+    {
+      "module": "github.com/mfridman/interpolate",
+      "version": "v0.2.0",
+      "sum": "h1:HM9ID8p6CUxoMJX+fECOtGQ2Mu7TW/GIMPyu48nnvUg=",
+      "zip_sha256": "8de449d6ac314a816a972c38fb92a73119621864bf114325d1da85d831076420"
+    },
+    {
+      "module": "github.com/mitchellh/go-wordwrap",
+      "version": "v1.0.1",
+      "sum": "h1:TLuKupo69TCn6TQSyGxwI1EblZZEsQ0vMlAFQflz0v0=",
+      "zip_sha256": "5f96426c4b3b3e90a9b7471568cb1d61d6a306744f5d4765a30fa8a61e1c0b47"
+    },
+    {
+      "module": "github.com/munnerz/goautoneg",
+      "version": "v0.0.0-20191010083416-a7dc8b61c822",
+      "sum": "h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA=",
+      "zip_sha256": "3d7ce17916779890be02ea6b3dd6345c3c30c1df502ad9d8b5b9b310e636afd9"
+    },
+    {
+      "module": "github.com/ogier/pflag",
+      "version": "v0.0.1",
+      "sum": "h1:RW6JSWSu/RkSatfcLtogGfFgpim5p7ARQ10ECk5O750=",
+      "zip_sha256": "c4db0ecff32deb3205c705d72a616bce01e1f6a1948c851d30b52deeec3fbf91"
+    },
+    {
+      "module": "github.com/pkg/errors",
+      "version": "v0.9.1",
+      "sum": "h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=",
+      "zip_sha256": "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+    },
+    {
+      "module": "github.com/prometheus/client_model",
+      "version": "v0.6.3",
+      "sum": "h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo=",
+      "zip_sha256": "92f5d9a39b75bdc3f6733563934438148a3c3661420a8f742fea8cbf40d39abe"
+    },
+    {
+      "module": "github.com/prometheus/common",
+      "version": "v0.72.0",
+      "sum": "h1:tAYsE+sPJxIncDAobm4H5aQjmox9ZxEIIqPbiffa8G4=",
+      "zip_sha256": "7ba7a7e373c9c87626224e24526d664972848b24a00f36923b94e2e93a6fe182"
+    },
+    {
+      "module": "github.com/prometheus/procfs",
+      "version": "v0.23.0",
+      "sum": "h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH/o4=",
+      "zip_sha256": "324b25b3ba7f7c759c4099029912054fa52e3a922d832b18888ed425454d11d0"
+    },
+    {
+      "module": "github.com/rogpeppe/go-internal",
+      "version": "v1.16.0",
+      "sum": "h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=",
+      "zip_sha256": "02048d8a3aee2ad0f9bcde5ae6659a19b68c24483d2358cb2a5f0f41d42db5c6"
+    },
+    {
+      "module": "github.com/sagikazarmark/locafero",
+      "version": "v0.12.0",
+      "sum": "h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4=",
+      "zip_sha256": "e42751ae533e4f7642df550b2fafb70a0e5d16dc1ce0551c800b07b86407fd11"
+    },
+    {
+      "module": "github.com/sanity-io/litter",
+      "version": "v1.5.8",
+      "sum": "h1:uM/2lKrWdGbRXDrIq08Lh9XtVYoeGtcQxk9rtQ7+rYg=",
+      "zip_sha256": "4880fcf58f4d2f712273bfd123a14d93161659054685ccb11aba31561e1bb17b"
+    },
+    {
+      "module": "github.com/segmentio/asm",
+      "version": "v1.2.1",
+      "sum": "h1:DTNbBqs57ioxAD4PrArqftgypG4/qNpXoJx8TVXxPR0=",
+      "zip_sha256": "04ee03ed0972329c3c8fa1cd57a30397be37b82f3e2ba2251d56ba9c6fbc1d99"
+    },
+    {
+      "module": "github.com/sosodev/duration",
+      "version": "v1.3.1",
+      "sum": "h1:qtHBDMQ6lvMQsL15g4aopM4HEfOaYuhWBw3NPTtlqq4=",
+      "zip_sha256": "16aa29f0ed95d244b97060108c155e07eb1dbe740be1086649694a48e41b16c2"
+    },
+    {
+      "module": "github.com/spf13/afero",
+      "version": "v1.15.0",
+      "sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=",
+      "zip_sha256": "d03a0bbce87eeaa1c23f0c0276707bb2d59f46efee875d7d7f1d570201be6e1f"
+    },
+    {
+      "module": "github.com/spf13/cast",
+      "version": "v1.10.0",
+      "sum": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY=",
+      "zip_sha256": "7c7ba27f9979ada980c2a69f6b2fdf7b4ce1f2b766e245c0a4716f546ad7ddce"
+    },
+    {
+      "module": "github.com/spf13/pflag",
+      "version": "v1.0.10",
+      "sum": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=",
+      "zip_sha256": "a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca"
+    },
+    {
+      "module": "github.com/stretchr/objx",
+      "version": "v0.5.3",
+      "sum": "h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=",
+      "zip_sha256": "cdc804051b06efceea75ee9b0b6349d2f92f17cd46c6193c4a8dfb0f51465a44"
+    },
+    {
+      "module": "github.com/subosito/gotenv",
+      "version": "v1.6.0",
+      "sum": "h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8=",
+      "zip_sha256": "142db3dd2328e744c157e85cf3291d027013b79f92a45984f860fe38bc0f1f8d"
+    },
+    {
+      "module": "github.com/tetratelabs/wabin",
+      "version": "v0.0.0-20230304001439-f6f874872834",
+      "sum": "h1:ZF+QBjOI+tILZjBaFj3HgFonKXUcwgJ4djLb6i42S3Q=",
+      "zip_sha256": "bbe23720ff0853be388f9c1cdc6f604a4beb43c6e0dd363f17062c3271d19efe"
+    },
+    {
+      "module": "github.com/valyala/fastjson",
+      "version": "v1.6.10",
+      "sum": "h1:/yjJg8jaVQdYR3arGxPE2X5z89xrlhS0eGXdv+ADTh4=",
+      "zip_sha256": "9b4ec65a79a668f4948baf45f53d127f6c36cd37f78c1f5cfee672bd377afce7"
+    },
+    {
+      "module": "go.opentelemetry.io/proto/otlp",
+      "version": "v1.11.0",
+      "sum": "h1:5rrYs0Ykyj50sdU/JU0x8etU+LubXWb+gED6TbEdMIk=",
+      "zip_sha256": "790b98d472e7095511fa7feddd04e1d85bd844226e03ba482bd4105ef2217e09"
+    },
+    {
+      "module": "go.uber.org/multierr",
+      "version": "v1.11.0",
+      "sum": "h1:blXXJkSxSSfBVBlC76pxqeO+LN3aDfLQo+309xJstO0=",
+      "zip_sha256": "2249b5d2fdce61f6ee661a679d8552599af084a761cbbc871da77641bddce0c3"
+    },
+    {
+      "module": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "sum": "h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=",
+      "zip_sha256": "5ec6b154ced05b5fe8b15aef1287d647a70c9a53f43aa14e42d2bb5aee6cffac"
+    },
+    {
+      "module": "go.yaml.in/yaml/v4",
+      "version": "v4.0.0",
+      "sum": "h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=",
+      "zip_sha256": "06fd129dc0c517aacd9d50d1dfafa2b9aea04017959786aa77edf3a21d00cb00"
+    },
+    {
+      "module": "golang.org/x/mod",
+      "version": "v0.42.0",
+      "sum": "h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=",
+      "zip_sha256": "2770e372e42c30dd498d63bb094fe257edfad6882c611f8e0d82925feac159f3"
+    },
+    {
+      "module": "golang.org/x/telemetry",
+      "version": "v0.0.0-20261009151841-97e8ea77aa2a",
+      "sum": "h1:wnveMBKHwx8/nIb8WYT5P9vtefdXOvIWxzycCkc5n6Q=",
+      "zip_sha256": "d716edef11729767caecb52ed5d76bb0d7cf17c9f91cc5a57a698e9847d3f2ba"
+    },
+    {
+      "module": "golang.org/x/tools",
+      "version": "v0.52.0",
+      "sum": "h1:ryxg4U63oaUYk7uOLTF37n43f4qgtGvqV4Ioit1BaEs=",
+      "zip_sha256": "90b2a941aa5f2fe87564b8e38c3f03796de2e3597b7f4c52a9a6a53201b32c48"
+    },
+    {
+      "module": "google.golang.org/protobuf",
+      "version": "v1.36.12",
+      "sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+      "zip_sha256": "68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6"
+    },
+    {
+      "module": "gopkg.in/ini.v1",
+      "version": "v1.67.3",
+      "sum": "h1:iM9Lhz5MRSGhHVGGwCuzG9KO8PoirCXj/m/qTmOJJQw=",
+      "zip_sha256": "20ab7e3150a9d0a098b5f642cc2a1ba1886da48ae0ec4080240bf33f7a7086c2"
+    },
+    {
+      "module": "gopkg.in/natefinch/npipe.v2",
+      "version": "v2.0.0-20160621034901-c1b8fa8bdcce",
+      "sum": "h1:+JknDZhAj8YMt7GC73Ei8pv4MzjDUNPHgQWJdtMAaDU=",
+      "zip_sha256": "bbe7d7542b75798de10ce3e99013c65e7d6d9346bb6a2258a1f501b3f1ea472d"
+    },
+    {
+      "module": "github.com/navidrome/navidrome/plugins/pdk/go",
+      "version": "v0.0.0-20260303204839-f03ca44a8ec4",
+      "sum": "h1:LgSTogYiu31eQF8BMh3fDuIcZ82chzIZDi/U/HZYYbA=",
+      "zip_sha256": "3c95fb3709ce3f050dc61a3c98ce43e2d4582eff1726f1df7a51e387ca99dff9"
+    },
+    {
+      "module": "github.com/onsi/ginkgo/v2",
+      "version": "v2.28.1",
+      "sum": "h1:S4hj+HbZp40fNKuLUQOYLDgZLwNUVn19N3Atb98NCyI=",
+      "zip_sha256": "891385f21bdd25125fbb7f1436bfaceba8ddcba16502affa5ed361c24249cd73"
+    },
+    {
+      "module": "github.com/onsi/gomega",
+      "version": "v1.39.1",
+      "sum": "h1:1IJLAad4zjPn2PsnhH70V4DKRFlrCzGBNrNaru+Vf28=",
+      "zip_sha256": "c48ca687d7e457c9d631f2bd06da14aa1c053c03c189bc1e8afadbfbfb44f09a"
+    },
+    {
+      "module": "github.com/stretchr/testify",
+      "version": "v1.11.1",
+      "sum": "h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=",
+      "zip_sha256": "b7325b561ead5304b72b9f32aebc871ff49b3823667d530a49fd6c8f3adfc96e"
+    },
+    {
+      "module": "github.com/Masterminds/semver/v3",
+      "version": "v3.4.0",
+      "sum": "h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=",
+      "zip_sha256": "20cf1a0cf1820860c47cb87a0daa1422824e39ca15f47bb59a52b33bce31a239"
+    },
+    {
+      "module": "github.com/davecgh/go-spew",
+      "version": "v1.1.1",
+      "sum": "h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=",
+      "zip_sha256": "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d"
+    },
+    {
+      "module": "github.com/extism/go-pdk",
+      "version": "v1.1.3",
+      "sum": "h1:hfViMPWrqjN6u67cIYRALZTZLk/enSPpNKa+rZ9X2SQ=",
+      "zip_sha256": "79849b499e2887a9c1b724529dadb566180b2a1084fef975e1c33fa3a4910238"
+    },
+    {
+      "module": "github.com/go-logr/logr",
+      "version": "v1.4.3",
+      "sum": "h1:CjnDlHq8ikf6E492q6eKboGOC0T8CDaOvkHCIg8idEI=",
+      "zip_sha256": "523d7a3587fe73f61ef41c8bc627f7d7f38de8104d46278154b307e60770ad70"
+    },
+    {
+      "module": "github.com/go-task/slim-sprig/v3",
+      "version": "v3.0.0",
+      "sum": "h1:sUs3vkvUymDpBKi3qH1YSqBQk9+9D/8M2mN1vB6EwHI=",
+      "zip_sha256": "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7"
+    },
+    {
+      "module": "github.com/google/go-cmp",
+      "version": "v0.7.0",
+      "sum": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=",
+      "zip_sha256": "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+    },
+    {
+      "module": "github.com/google/pprof",
+      "version": "v0.0.0-20260115054156-294ebfa9ad83",
+      "sum": "h1:z2ogiKUYzX5Is6zr/vP9vJGqPwcdqsWjOt+V8J7+bTc=",
+      "zip_sha256": "731e9ebf85bee2fadd915225d3eaa394d64621b0eceabd06ce350093100a8efb"
+    },
+    {
+      "module": "github.com/pmezard/go-difflib",
+      "version": "v1.0.0",
+      "sum": "h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=",
+      "zip_sha256": "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+    },
+    {
+      "module": "github.com/stretchr/objx",
+      "version": "v0.5.2",
+      "sum": "h1:xuMeJ0Sdp5ZMRXx/aWO6RZxdr3beISkG5/G/aIRr3pY=",
+      "zip_sha256": "3c22c1d1c4c4024eb16a12f0187775640bf35d51b0a06649febc7797119451c0"
+    },
+    {
+      "module": "go.yaml.in/yaml/v3",
+      "version": "v3.0.4",
+      "sum": "h1:tfq32ie2Jv2UxXFdLJdh3jXuOzWiL1fo0bu/FbuKpbc=",
+      "zip_sha256": "0317dae56eaa9e9954467c8768fd6a89ba2005f1534e2c26fce5163ad8d2ef31"
+    },
+    {
+      "module": "golang.org/x/mod",
+      "version": "v0.32.0",
+      "sum": "h1:9F4d3PHLljb6x//jOyokMv3eX+YDeepZSEo3mFJy93c=",
+      "zip_sha256": "c0fcee2c1ef1a0a817e81056342bc6cb8b12d11be1addfe3ba87434a2e3044cf"
+    },
+    {
+      "module": "golang.org/x/net",
+      "version": "v0.49.0",
+      "sum": "h1:eeHFmOGUTtaaPSGNmjBKpbng9MulQsJURQUAfUwY++o=",
+      "zip_sha256": "c07a4d56c3db52dc2b29c65b134f96c2cb071e8a50e4f488ac7facb46005cc85"
+    },
+    {
+      "module": "golang.org/x/sync",
+      "version": "v0.19.0",
+      "sum": "h1:vV+1eWNmZ5geRlYjzm2adRgW2/mcpevXNg50YZtPCE4=",
+      "zip_sha256": "25211fe2cffd8020bb405b9adb7a90f5e06760f2818b8fb2e74aaaa21a66ed9e"
+    },
+    {
+      "module": "golang.org/x/sys",
+      "version": "v0.40.0",
+      "sum": "h1:DBZZqJ2Rkml6QMQsZywtnjnnGvHza6BTfYFWY9kjEWQ=",
+      "zip_sha256": "d7f9fe44300fc8d47b30d06cd001d9c62c54c6119818a19a2e33a93538971669"
+    },
+    {
+      "module": "golang.org/x/text",
+      "version": "v0.33.0",
+      "sum": "h1:B3njUFyqtHDUI5jMn1YIr5B0IE2U0qck04r6d4KPAxE=",
+      "zip_sha256": "f01cdf85f6a597aa4526d68b5c2e5a3470a6f162b96bb9867af37f059b96db5a"
+    },
+    {
+      "module": "golang.org/x/tools",
+      "version": "v0.41.0",
+      "sum": "h1:a9b8iMweWG+S0OBnlU36rzLp20z1Rp10w+IY2czHTQc=",
+      "zip_sha256": "7cc6adbaad471e4a1850cace50c56227f78b06a077f0e9154b27e23e199d7a84"
+    },
+    {
+      "module": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "sum": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=",
+      "zip_sha256": "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"
+    }
+  ],
+  "blockers": [
+    "No complete mapping of the distributed binary/UI/plugin to all required third-party notices and copyright statements.",
+    "Published top-level source archives do not include the full source/dependency closure; embedded and generated components need explicit preferred sources and build/relink instructions.",
+    "Static glibc/compiler-runtime provenance and the applicable source/relink compliance route have not been established for the upstream standalone binary."
+  ],
+  "release_gate": "No TerraMaster version submission and no re-publication of an installable candidate until all blockers are resolved."
+}
