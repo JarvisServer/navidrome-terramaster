@@ -1,0 +1,26 @@
+[Unit]
+Description=Navidrome music server (Hermes)
+After=network.target
+StartLimitBurst=5
+StartLimitIntervalSec=60
+[Service]
+Type=simple
+User=hermes-navidrome
+Group=hermes-navidrome
+WorkingDirectory=/usr/local/hermes-navidrome
+ExecStart=/usr/local/hermes-navidrome/bin/navidrome --configfile /usr/local/hermes-navidrome/config/navidrome.toml
+Restart=on-failure
+RestartSec=10
+TimeoutStartSec=30
+TimeoutStopSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/usr/local/hermes-navidrome/data/cache /usr/local/hermes-navidrome/data/persistent/state /usr/local/hermes-navidrome/logs
+ReadOnlyPaths=/usr/local/hermes-navidrome/data/persistent/music
+LimitNOFILE=65536
+CPUQuota=200%
+MemoryMax=2048M
+[Install]
+WantedBy=multi-user.target

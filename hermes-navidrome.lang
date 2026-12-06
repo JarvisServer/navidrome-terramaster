@@ -1,0 +1,98 @@
+[zh-cn]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[zh-hk]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[en-us]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[fr-fr]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[de-de]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[it-it]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Pacchetto indipendente Hermes di Navidrome, server musicale open source. Ascolta la tua musica dal browser o con client Subsonic. Include utente di servizio dedicato, dati persistenti e transcodifica FFmpeg."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[es-es]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[hu-hu]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[ja-jp]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[ko-kr]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[pl-pl]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[ru-ru]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[tr-tr]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
+[pt-pt]
+name = "Navidrome (Hermes)"
+auth = "Hermes"
+descript = "Independent Hermes package of Navidrome, the open source music server. Stream your own music through a browser or Subsonic clients. Includes a dedicated service user, persistent data and FFmpeg transcoding."
+release_note = "Initial TOS 7 beta package. Navidrome 0.65.0."
+important = "Independent community package. Uses port 14533. Put music in hermes-navidrome-data/music. The original OutkastM package is not migrated automatically. Read the README before installing."
+
